@@ -1,0 +1,2087 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>Trắc Nghiệm Triết Học Mác – Lênin (143 Câu Chuẩn Tài Liệu)</title>
+    <meta name="claude:search" content="Trang trắc nghiệm Triết học Mác – Lênin gồm 143 câu chia 3 chương. Có chế độ ôn luyện, thi thử, chấm điểm và tra cứu đáp án, dùng được trên điện thoại và máy tính.">
+    <style>
+        :root {
+            --bg-main: #f1f5f9;
+            --bg-card: #ffffff;
+            --bg-subtle: #f8fafc;
+            --text-primary: #0f172a;
+            --text-secondary: #475569;
+            --text-muted: #64748b;
+            --border-color: #e2e8f0;
+            --primary: #1e3a8a;
+            --primary-hover: #1d4ed8;
+            --primary-light: #eff6ff;
+            --primary-border: #bfdbfe;
+            --success: #059669;
+            --success-bg: #ecfdf5;
+            --success-border: #a7f3d0;
+            --danger: #dc2626;
+            --danger-bg: #fef2f2;
+            --danger-border: #fecaca;
+            --warning: #d97706;
+            --warning-bg: #fffbeb;
+            --warning-border: #fde68a;
+            --radius-lg: 16px;
+            --radius-md: 12px;
+            --radius-sm: 8px;
+            --shadow-sm: 0 1px 3px rgba(15, 23, 42, 0.06), 0 1px 2px rgba(15, 23, 42, 0.04);
+            --shadow-md: 0 4px 12px rgba(15, 23, 42, 0.08);
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+            background-color: var(--bg-main);
+            color: var(--text-primary);
+            line-height: 1.55;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
+
+        /* Header */
+        .app-header {
+            background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 100%);
+            color: #ffffff;
+            padding: 14px 20px;
+            position: sticky;
+            top: 0;
+            z-index: 50;
+            box-shadow: var(--shadow-md);
+        }
+
+        .header-inner {
+            max-width: 1160px;
+            margin: 0 auto;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 12px;
+        }
+
+        .brand {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            cursor: pointer;
+        }
+
+        .brand-icon {
+            width: 38px;
+            height: 38px;
+            border-radius: 10px;
+            background: rgba(255, 255, 255, 0.14);
+            border: 1px solid rgba(255, 255, 255, 0.25);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 800;
+            font-size: 18px;
+            color: #93c5fd;
+        }
+
+        .brand-title {
+            font-size: 17px;
+            font-weight: 700;
+            letter-spacing: -0.01em;
+        }
+
+        .brand-sub {
+            font-size: 12px;
+            color: #cbd5e1;
+        }
+
+        .nav-tabs {
+            display: flex;
+            gap: 8px;
+            flex-wrap: wrap;
+        }
+
+        .nav-btn {
+            background: rgba(255, 255, 255, 0.1);
+            color: #e2e8f0;
+            border: 1px solid rgba(255, 255, 255, 0.15);
+            padding: 8px 14px;
+            border-radius: 10px;
+            font-size: 13px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.18s ease;
+        }
+
+        .nav-btn:hover {
+            background: rgba(255, 255, 255, 0.2);
+            color: #ffffff;
+        }
+
+        .nav-btn.active {
+            background: #ffffff;
+            color: var(--primary);
+            border-color: #ffffff;
+        }
+
+        /* Main Container */
+        .container {
+            max-width: 1160px;
+            width: 100%;
+            margin: 0 auto;
+            padding: 24px 16px 48px;
+            flex: 1;
+        }
+
+        .card {
+            background: var(--bg-card);
+            border: 1px solid var(--border-color);
+            border-radius: var(--radius-lg);
+            box-shadow: var(--shadow-sm);
+            padding: 24px;
+        }
+
+        .hidden {
+            display: none !important;
+        }
+
+        /* Home Screen */
+        .hero-banner {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            gap: 16px;
+            padding-bottom: 20px;
+            margin-bottom: 24px;
+            border-bottom: 1px solid var(--border-color);
+        }
+
+        .badge-verified {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            background: var(--success-bg);
+            color: var(--success);
+            border: 1px solid var(--success-border);
+            padding: 4px 12px;
+            border-radius: 999px;
+            font-size: 12px;
+            font-weight: 700;
+            margin-bottom: 8px;
+        }
+
+        .hero-title {
+            font-size: 24px;
+            font-weight: 800;
+            color: var(--text-primary);
+            margin-bottom: 4px;
+        }
+
+        .hero-desc {
+            font-size: 14px;
+            color: var(--text-secondary);
+        }
+
+        .stats-pill-group {
+            display: flex;
+            gap: 12px;
+            background: var(--bg-subtle);
+            border: 1px solid var(--border-color);
+            padding: 12px 18px;
+            border-radius: var(--radius-md);
+        }
+
+        .stat-pill {
+            text-align: center;
+            padding: 0 8px;
+        }
+
+        .stat-pill-val {
+            font-size: 20px;
+            font-weight: 800;
+            color: var(--primary);
+        }
+
+        .stat-pill-lbl {
+            font-size: 11px;
+            font-weight: 600;
+            color: var(--text-muted);
+            text-transform: uppercase;
+        }
+
+        .section-heading {
+            font-size: 15px;
+            font-weight: 700;
+            margin-bottom: 12px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .step-num {
+            width: 24px;
+            height: 24px;
+            border-radius: 6px;
+            background: var(--primary);
+            color: #fff;
+            font-size: 12px;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .grid-2 {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 12px;
+            margin-bottom: 24px;
+        }
+
+        .grid-3 {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 12px;
+            margin-bottom: 24px;
+        }
+
+        @media (max-width: 768px) {
+            .grid-2, .grid-3 {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        /* Selectable Option Cards */
+        .choice-card {
+            border: 2px solid var(--border-color);
+            border-radius: var(--radius-md);
+            padding: 16px;
+            cursor: pointer;
+            transition: all 0.15s ease;
+            background: #fff;
+            position: relative;
+        }
+
+        .choice-card:hover {
+            border-color: #93c5fd;
+            background: #f8fafc;
+        }
+
+        .choice-card.selected {
+            border-color: var(--primary);
+            background: var(--primary-light);
+        }
+
+        .choice-card-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 8px;
+            margin-bottom: 4px;
+        }
+
+        .choice-card-title {
+            font-weight: 700;
+            font-size: 15px;
+            color: var(--text-primary);
+        }
+
+        .choice-card-tag {
+            font-size: 12px;
+            font-weight: 700;
+            background: #e2e8f0;
+            color: #334155;
+            padding: 2px 8px;
+            border-radius: 6px;
+            white-space: nowrap;
+        }
+
+        .choice-card.selected .choice-card-tag {
+            background: var(--primary);
+            color: #fff;
+        }
+
+        .choice-card-sub {
+            font-size: 13px;
+            color: var(--text-secondary);
+        }
+
+        /* Form controls */
+        .control-box {
+            background: var(--bg-subtle);
+            border: 1px solid var(--border-color);
+            border-radius: var(--radius-md);
+            padding: 14px;
+        }
+
+        .control-label {
+            display: block;
+            font-size: 12px;
+            font-weight: 700;
+            color: var(--text-secondary);
+            text-transform: uppercase;
+            margin-bottom: 6px;
+        }
+
+        select, input[type="text"] {
+            width: 100%;
+            padding: 9px 12px;
+            border: 1px solid #cbd5e1;
+            border-radius: 8px;
+            font-size: 14px;
+            font-weight: 500;
+            background: #fff;
+            color: var(--text-primary);
+        }
+
+        select:focus, input[type="text"]:focus {
+            outline: none;
+            border-color: var(--primary);
+            box-shadow: 0 0 0 3px rgba(30, 58, 138, 0.12);
+        }
+
+        .checkbox-row {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            font-size: 14px;
+            font-weight: 500;
+            cursor: pointer;
+            margin-bottom: 8px;
+        }
+
+        .checkbox-row:last-child {
+            margin-bottom: 0;
+        }
+
+        .checkbox-row input {
+            width: 16px;
+            height: 16px;
+            accent-color: var(--primary);
+            cursor: pointer;
+        }
+
+        /* Buttons */
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            padding: 11px 20px;
+            border-radius: 10px;
+            font-size: 14px;
+            font-weight: 700;
+            border: none;
+            cursor: pointer;
+            transition: all 0.15s ease;
+        }
+
+        .btn:disabled {
+            opacity: 0.45;
+            cursor: not-allowed;
+        }
+
+        .btn-primary {
+            background: var(--primary);
+            color: #ffffff;
+            box-shadow: 0 2px 6px rgba(30, 58, 138, 0.25);
+        }
+
+        .btn-primary:hover:not(:disabled) {
+            background: var(--primary-hover);
+        }
+
+        .btn-secondary {
+            background: #e2e8f0;
+            color: #1e293b;
+        }
+
+        .btn-secondary:hover:not(:disabled) {
+            background: #cbd5e1;
+        }
+
+        .btn-success {
+            background: var(--success);
+            color: #ffffff;
+        }
+
+        .btn-danger {
+            background: var(--danger);
+            color: #ffffff;
+        }
+
+        .btn-warning-outline {
+            background: var(--warning-bg);
+            color: var(--warning);
+            border: 1px solid var(--warning-border);
+        }
+
+        .btn-lg {
+            padding: 14px 28px;
+            font-size: 16px;
+        }
+
+        /* Active Quiz Layout */
+        .quiz-topbar {
+            background: #fff;
+            border: 1px solid var(--border-color);
+            border-radius: var(--radius-md);
+            padding: 14px 18px;
+            margin-bottom: 20px;
+            box-shadow: var(--shadow-sm);
+        }
+
+        .quiz-topbar-row {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            gap: 12px;
+            margin-bottom: 10px;
+        }
+
+        .mode-pill {
+            font-size: 12px;
+            font-weight: 700;
+            padding: 4px 10px;
+            border-radius: 6px;
+            background: var(--primary-light);
+            color: var(--primary);
+        }
+
+        .live-counters {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            font-size: 13px;
+            font-weight: 700;
+        }
+
+        .counter-ok {
+            background: var(--success-bg);
+            color: var(--success);
+            padding: 4px 10px;
+            border-radius: 6px;
+        }
+
+        .counter-err {
+            background: var(--danger-bg);
+            color: var(--danger);
+            padding: 4px 10px;
+            border-radius: 6px;
+        }
+
+        .timer-pill {
+            font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+            font-size: 15px;
+            font-weight: 800;
+            background: #f1f5f9;
+            padding: 5px 12px;
+            border-radius: 8px;
+            color: var(--text-primary);
+        }
+
+        .timer-pill.urgent {
+            background: var(--danger-bg);
+            color: var(--danger);
+        }
+
+        .progress-wrap {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .progress-track {
+            flex: 1;
+            height: 8px;
+            background: #e2e8f0;
+            border-radius: 999px;
+            overflow: hidden;
+        }
+
+        .progress-fill {
+            height: 100%;
+            background: var(--primary);
+            width: 0%;
+            transition: width 0.25s ease;
+        }
+
+        .quiz-workspace {
+            display: grid;
+            grid-template-columns: 1fr 310px;
+            gap: 20px;
+            align-items: start;
+        }
+
+        @media (max-width: 900px) {
+            .quiz-workspace {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        .q-header {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            gap: 10px;
+            padding-bottom: 14px;
+            margin-bottom: 18px;
+            border-bottom: 1px solid var(--border-color);
+        }
+
+        .q-badge {
+            background: var(--primary);
+            color: #fff;
+            font-weight: 700;
+            font-size: 13px;
+            padding: 5px 12px;
+            border-radius: 8px;
+        }
+
+        .q-chap {
+            font-size: 12px;
+            font-weight: 600;
+            color: var(--text-secondary);
+            background: #f1f5f9;
+            padding: 5px 10px;
+            border-radius: 8px;
+        }
+
+        .q-actions {
+            display: flex;
+            gap: 8px;
+        }
+
+        .q-action-btn {
+            font-size: 12px;
+            font-weight: 600;
+            padding: 6px 10px;
+            border-radius: 8px;
+            border: 1px solid var(--border-color);
+            background: #fff;
+            color: var(--text-secondary);
+            cursor: pointer;
+        }
+
+        .q-action-btn:hover {
+            background: #f8fafc;
+        }
+
+        .q-action-btn.flagged {
+            background: #f59e0b;
+            color: #fff;
+            border-color: #d97706;
+        }
+
+        .q-text {
+            font-size: 18px;
+            font-weight: 700;
+            color: var(--text-primary);
+            margin-bottom: 20px;
+            line-height: 1.5;
+        }
+
+        .options-list {
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+
+        .option-btn {
+            width: 100%;
+            text-align: left;
+            padding: 14px 16px;
+            border: 2px solid var(--border-color);
+            border-radius: var(--radius-md);
+            background: #ffffff;
+            display: flex;
+            align-items: flex-start;
+            gap: 12px;
+            cursor: pointer;
+            transition: all 0.14s ease;
+            font-size: 15px;
+            color: var(--text-primary);
+        }
+
+        .option-btn:hover:not(.locked) {
+            border-color: #60a5fa;
+            background: #f8fafc;
+        }
+
+        .option-btn.selected {
+            border-color: var(--primary);
+            background: var(--primary-light);
+            font-weight: 600;
+        }
+
+        .option-btn.correct {
+            border-color: var(--success);
+            background: var(--success-bg);
+            color: #064e3b;
+            font-weight: 600;
+        }
+
+        .option-btn.wrong {
+            border-color: var(--danger);
+            background: var(--danger-bg);
+            color: #7f1d1d;
+        }
+
+        .option-btn.dimmed {
+            opacity: 0.65;
+        }
+
+        .opt-letter {
+            width: 28px;
+            height: 28px;
+            border-radius: 7px;
+            background: #f1f5f9;
+            border: 1px solid #cbd5e1;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 13px;
+            font-weight: 800;
+            flex-shrink: 0;
+            color: #334155;
+        }
+
+        .option-btn.selected .opt-letter {
+            background: var(--primary);
+            color: #fff;
+            border-color: var(--primary);
+        }
+
+        .option-btn.correct .opt-letter {
+            background: var(--success);
+            color: #fff;
+            border-color: var(--success);
+        }
+
+        .option-btn.wrong .opt-letter {
+            background: var(--danger);
+            color: #fff;
+            border-color: var(--danger);
+        }
+
+        .feedback-banner {
+            margin-top: 18px;
+            padding: 14px 16px;
+            border-radius: var(--radius-md);
+            font-size: 14px;
+            border: 1px solid;
+        }
+
+        .feedback-banner.ok {
+            background: var(--success-bg);
+            border-color: var(--success-border);
+            color: #065f46;
+        }
+
+        .feedback-banner.err {
+            background: var(--danger-bg);
+            border-color: var(--danger-border);
+            color: #991b1b;
+        }
+
+        .feedback-banner.info {
+            background: var(--warning-bg);
+            border-color: var(--warning-border);
+            color: #92400e;
+        }
+
+        .quiz-nav-footer {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 10px;
+            margin-top: 16px;
+            background: #fff;
+            padding: 14px 18px;
+            border-radius: var(--radius-md);
+            border: 1px solid var(--border-color);
+        }
+
+        /* Question Palette */
+        .palette-card {
+            background: #fff;
+            border: 1px solid var(--border-color);
+            border-radius: var(--radius-lg);
+            padding: 18px;
+            position: sticky;
+            top: 82px;
+        }
+
+        .palette-legend {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 6px;
+            font-size: 11px;
+            color: var(--text-secondary);
+            margin-bottom: 14px;
+            padding-bottom: 12px;
+            border-bottom: 1px solid var(--border-color);
+        }
+
+        .legend-item {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+        }
+
+        .dot {
+            width: 11px;
+            height: 11px;
+            border-radius: 3px;
+            display: inline-block;
+        }
+
+        .palette-grid {
+            display: grid;
+            grid-template-columns: repeat(6, 1fr);
+            gap: 6px;
+            max-height: 380px;
+            overflow-y: auto;
+            padding-right: 4px;
+        }
+
+        .pal-btn {
+            height: 34px;
+            border-radius: 7px;
+            border: 1px solid #cbd5e1;
+            background: #f8fafc;
+            font-size: 12px;
+            font-weight: 700;
+            color: #334155;
+            cursor: pointer;
+            position: relative;
+        }
+
+        .pal-btn.current {
+            outline: 2px solid #0f172a;
+            outline-offset: 1px;
+        }
+
+        .pal-btn.answered {
+            background: var(--primary);
+            color: #fff;
+            border-color: var(--primary);
+        }
+
+        .pal-btn.correct {
+            background: var(--success);
+            color: #fff;
+            border-color: var(--success);
+        }
+
+        .pal-btn.wrong {
+            background: var(--danger);
+            color: #fff;
+            border-color: var(--danger);
+        }
+
+        .pal-btn.flagged::after {
+            content: "";
+            position: absolute;
+            top: -3px;
+            right: -3px;
+            width: 9px;
+            height: 9px;
+            border-radius: 50%;
+            background: #f59e0b;
+            border: 1.5px solid #fff;
+        }
+
+        /* Result Screen */
+        .result-header {
+            background: linear-gradient(135deg, #1e3a8a 0%, #0f172a 100%);
+            color: #fff;
+            border-radius: var(--radius-lg);
+            padding: 28px;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            gap: 20px;
+            margin-bottom: 20px;
+        }
+
+        .score-box {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+            background: rgba(255, 255, 255, 0.1);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            padding: 16px 24px;
+            border-radius: var(--radius-md);
+        }
+
+        .score-big {
+            font-size: 40px;
+            font-weight: 900;
+            color: #fde047;
+            line-height: 1;
+        }
+
+        .review-card {
+            border: 1px solid var(--border-color);
+            border-radius: var(--radius-md);
+            padding: 18px;
+            margin-bottom: 14px;
+            background: #fff;
+        }
+
+        .review-opt {
+            padding: 10px 12px;
+            border-radius: 8px;
+            border: 1px solid var(--border-color);
+            margin-top: 8px;
+            font-size: 14px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .review-opt.is-correct {
+            background: var(--success-bg);
+            border-color: var(--success);
+            color: #064e3b;
+            font-weight: 600;
+        }
+
+        .review-opt.is-wrong {
+            background: var(--danger-bg);
+            border-color: var(--danger);
+            color: #7f1d1d;
+        }
+
+        /* Bank Lookup Screen */
+        .bank-toolbar {
+            display: grid;
+            grid-template-columns: 1fr 240px;
+            gap: 12px;
+            margin-bottom: 20px;
+        }
+
+        @media (max-width: 640px) {
+            .bank-toolbar {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        .underline-ans {
+            text-decoration: underline;
+            text-decoration-thickness: 2px;
+            text-underline-offset: 3px;
+            color: var(--success);
+            font-weight: 700;
+        }
+
+        /* Custom Modal */
+        .modal-backdrop {
+            position: fixed;
+            inset: 0;
+            background: rgba(15, 23, 42, 0.6);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 16px;
+            z-index: 100;
+        }
+
+        .modal-dialog {
+            background: #fff;
+            border-radius: var(--radius-lg);
+            max-width: 440px;
+            width: 100%;
+            padding: 24px;
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.15);
+        }
+
+        .modal-title {
+            font-size: 18px;
+            font-weight: 800;
+            margin-bottom: 8px;
+        }
+
+        .modal-body {
+            font-size: 14px;
+            color: var(--text-secondary);
+            margin-bottom: 20px;
+        }
+
+        .modal-footer {
+            display: flex;
+            justify-content: flex-end;
+            gap: 10px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 18px;
+            font-size: 12px;
+            color: var(--text-muted);
+            border-top: 1px solid var(--border-color);
+            background: #fff;
+        }
+    
+        @media (max-width: 640px) {
+            .app-header { padding: calc(8px + env(safe-area-inset-top, 0px)) 12px 8px; }
+            .header-inner { flex-direction: column; align-items: stretch; gap: 8px; }
+            .brand-sub { display: none; }
+            .brand-icon { width: 30px; height: 30px; font-size: 14px; }
+            .nav-tabs { flex-wrap: nowrap; }
+            .nav-btn { flex: 1; padding: 6px 8px; }
+            .container { padding: 14px 10px 32px; }
+            .card { padding: 16px; }
+        }
+    </style>
+    <link rel="manifest" href="manifest.json">
+    <link rel="apple-touch-icon" href="icon-180.png">
+    <meta name="theme-color" content="#0f172a">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-title" content="Triết MLN">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black">
+</head>
+<body>
+
+    <!-- Top Navigation Bar -->
+    <header class="app-header">
+        <div class="header-inner">
+            <div class="brand" onclick="requestGoHome()">
+                <div class="brand-icon">ML</div>
+                <div>
+                    <div class="brand-title">Triết Học Mác – Lênin</div>
+                    <div class="brand-sub">Hệ thống trắc nghiệm chuẩn 143 câu theo tài liệu gốc</div>
+                </div>
+            </div>
+            <div class="nav-tabs">
+                <button id="tab-home" class="nav-btn active" onclick="requestGoHome()">Làm bài thi</button>
+                <button id="tab-bank" class="nav-btn" onclick="openBankView()">Tra cứu 143 câu & Đáp án</button>
+            </div>
+        </div>
+    </header>
+
+    <main class="container">
+
+        <!-- ========================================== -->
+        <!-- 1. MÀN HÌNH THIẾT LẬP BÀI KIỂM TRA         -->
+        <!-- ========================================== -->
+        <section id="view-home" class="card">
+            <div class="hero-banner">
+                <div>
+                    <div class="badge-verified">✓ Đã đối chiếu 100% đáp án gạch chân từ file gốc</div>
+                    <h1 class="hero-title">Thiết lập bài kiểm tra trắc nghiệm</h1>
+                    <p class="hero-desc">Chọn chương kiến thức, chế độ luyện tập và bắt đầu làm bài ngay.</p>
+                </div>
+                <div class="stats-pill-group">
+                    <div class="stat-pill">
+                        <div class="stat-pill-val">143</div>
+                        <div class="stat-pill-lbl">Tổng câu</div>
+                    </div>
+                    <div class="stat-pill" style="border-left: 1px solid #e2e8f0; border-right: 1px solid #e2e8f0;">
+                        <div class="stat-pill-val">3</div>
+                        <div class="stat-pill-lbl">Chương</div>
+                    </div>
+                    <div class="stat-pill">
+                        <div class="stat-pill-val" id="best-score-display">--</div>
+                        <div class="stat-pill-lbl">Điểm cao nhất</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Bước 1: Chọn phạm vi -->
+            <div class="section-heading"><span class="step-num">1</span> Chọn phạm vi câu hỏi</div>
+            <div class="grid-2" id="scope-cards">
+                <div class="choice-card selected" data-scope="all" onclick="selectScope('all')">
+                    <div class="choice-card-header">
+                        <span class="choice-card-title">Tất cả 3 chương (Tổng hợp)</span>
+                        <span class="choice-card-tag">143 câu</span>
+                    </div>
+                    <div class="choice-card-sub">Bao quát toàn bộ nội dung học phần Triết học Mác – Lênin</div>
+                </div>
+                <div class="choice-card" data-scope="1" onclick="selectScope('1')">
+                    <div class="choice-card-header">
+                        <span class="choice-card-title">Chương 1: Khái luận về Triết học</span>
+                        <span class="choice-card-tag">24 câu</span>
+                    </div>
+                    <div class="choice-card-sub">Triết học và triết học Mác – Lênin (Câu 1 – Câu 24)</div>
+                </div>
+                <div class="choice-card" data-scope="2" onclick="selectScope('2')">
+                    <div class="choice-card-header">
+                        <span class="choice-card-title">Chương 2: Chủ nghĩa duy vật biện chứng</span>
+                        <span class="choice-card-tag">70 câu</span>
+                    </div>
+                    <div class="choice-card-sub">Vật chất, ý thức, phép biện chứng duy vật & nhận thức</div>
+                </div>
+                <div class="choice-card" data-scope="3" onclick="selectScope('3')">
+                    <div class="choice-card-header">
+                        <span class="choice-card-title">Chương 3: Chủ nghĩa duy vật lịch sử</span>
+                        <span class="choice-card-tag">49 câu</span>
+                    </div>
+                    <div class="choice-card-sub">Hình thái KT-XH, giai cấp, nhà nước & con người (Câu 1 – 49)</div>
+                </div>
+            </div>
+
+            <!-- Bước 2: Chọn chế độ -->
+            <div class="section-heading"><span class="step-num">2</span> Chọn chế độ làm bài</div>
+            <div class="grid-2" id="mode-cards">
+                <div class="choice-card selected" data-mode="practice" onclick="selectMode('practice')">
+                    <div class="choice-card-header">
+                        <span class="choice-card-title">Chế độ Ôn luyện (Biết ngay đáp án)</span>
+                        <span class="choice-card-tag">Khuyên dùng</span>
+                    </div>
+                    <div class="choice-card-sub">Chọn đáp án xong sẽ hiển thị ngay Đúng/Sai để bạn ghi nhớ kiến thức nhanh chóng.</div>
+                </div>
+                <div class="choice-card" data-mode="exam" onclick="selectMode('exam')">
+                    <div class="choice-card-header">
+                        <span class="choice-card-title">Chế độ Thi thử (Tính giờ & Chấm điểm)</span>
+                        <span class="choice-card-tag">Phòng thi</span>
+                    </div>
+                    <div class="choice-card-sub">Làm bài liên tục có đồng hồ đếm ngược, chỉ chấm điểm sau khi bấm nộp bài.</div>
+                </div>
+            </div>
+
+            <!-- Bước 3: Tùy chỉnh -->
+            <div class="section-heading"><span class="step-num">3</span> Tùy chỉnh số lượng & thời gian</div>
+            <div class="grid-3">
+                <div class="control-box">
+                    <label class="control-label" for="cfg-count">Số lượng câu hỏi</label>
+                    <select id="cfg-count">
+                        <option value="all">Tất cả câu hỏi trong phạm vi (143 câu)</option>
+                        <option value="10">10 câu ngẫu nhiên</option>
+                        <option value="20">20 câu ngẫu nhiên</option>
+                        <option value="40">40 câu ngẫu nhiên</option>
+                        <option value="50">50 câu ngẫu nhiên</option>
+                    </select>
+                </div>
+                <div class="control-box">
+                    <label class="control-label" for="cfg-time">Thời gian làm bài</label>
+                    <select id="cfg-time">
+                        <option value="0">Không giới hạn thời gian</option>
+                        <option value="15">15 phút</option>
+                        <option value="30">30 phút</option>
+                        <option value="45">45 phút</option>
+                        <option value="60">60 phút</option>
+                    </select>
+                </div>
+                <div class="control-box" style="display: flex; flex-direction: column; justify-content: center;">
+                    <label class="checkbox-row">
+                        <input type="checkbox" id="cfg-shuffle-q">
+                        <span>Trộn ngẫu nhiên thứ tự câu hỏi</span>
+                    </label>
+                    <label class="checkbox-row">
+                        <input type="checkbox" id="cfg-shuffle-a">
+                        <span>Trộn ngẫu nhiên đáp án A, B, C, D</span>
+                    </label>
+                </div>
+            </div>
+
+            <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px; padding-top: 12px; border-top: 1px solid var(--border-color);">
+                <span style="font-size: 13px; color: var(--text-muted);">
+                    Mẹo: Dùng phím <strong>A, B, C, D</strong> (hoặc <strong>1-4</strong>) để chọn đáp án, phím <strong>← →</strong> để chuyển câu.
+                </span>
+                <button class="btn btn-primary btn-lg" onclick="startQuiz()">Bắt đầu làm bài →</button>
+            </div>
+        </section>
+
+        <!-- ========================================== -->
+        <!-- 2. MÀN HÌNH LÀM BÀI TRẮC NGHIỆM            -->
+        <!-- ========================================== -->
+        <section id="view-quiz" class="hidden">
+            <div class="quiz-topbar">
+                <div class="quiz-topbar-row">
+                    <div style="display: flex; align-items: center; gap: 10px;">
+                        <span id="qz-mode-label" class="mode-pill">Chế độ Ôn luyện</span>
+                        <span id="qz-scope-label" style="font-size: 13px; font-weight: 600; color: var(--text-secondary);">Tất cả 3 chương</span>
+                    </div>
+                    <div class="live-counters">
+                        <span id="qz-ok-box" class="counter-ok">✓ Đúng: <span id="qz-ok-count">0</span></span>
+                        <span id="qz-err-box" class="counter-err">✕ Sai: <span id="qz-err-count">0</span></span>
+                        <span id="qz-timer" class="timer-pill">00:00</span>
+                    </div>
+                </div>
+                <div class="progress-wrap">
+                    <div class="progress-track">
+                        <div id="qz-progress-bar" class="progress-fill"></div>
+                    </div>
+                    <span style="font-size: 13px; font-weight: 700; color: var(--text-secondary); white-space: nowrap;">
+                        Đã làm: <span id="qz-done-count">0</span>/<span id="qz-total-count">0</span>
+                    </span>
+                </div>
+            </div>
+
+            <div class="quiz-workspace">
+                <!-- Cột trái: Câu hỏi -->
+                <div>
+                    <div class="card">
+                        <div class="q-header">
+                            <div style="display: flex; align-items: center; gap: 8px;">
+                                <span id="qz-num-badge" class="q-badge">Câu 1 / 143</span>
+                                <span id="qz-chap-badge" class="q-chap">Chương 1</span>
+                                <span id="qz-orig-id" class="q-chap" style="background: #eff6ff; color: #1e40af;">Mã gốc: C1-1</span>
+                            </div>
+                            <div class="q-actions">
+                                <button type="button" class="q-action-btn" onclick="revealAnswerNow()">💡 Xem đáp án</button>
+                                <button type="button" id="qz-flag-btn" class="q-action-btn" onclick="toggleFlag()">🚩 Đánh dấu</button>
+                            </div>
+                        </div>
+
+                        <div id="qz-question-text" class="q-text">Đang tải câu hỏi...</div>
+                        <div id="qz-options" class="options-list"></div>
+                        <div id="qz-feedback" class="feedback-banner hidden"></div>
+                    </div>
+
+                    <div class="quiz-nav-footer">
+                        <button id="btn-prev" class="btn btn-secondary" onclick="goPrev()">← Câu trước</button>
+                        <button class="btn btn-primary" onclick="confirmSubmit()">Nộp bài & Chấm điểm</button>
+                        <button id="btn-next" class="btn btn-secondary" onclick="goNext()">Câu tiếp →</button>
+                    </div>
+                </div>
+
+                <!-- Cột phải: Bảng điều hướng câu hỏi -->
+                <aside class="palette-card">
+                    <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 10px;">
+                        <strong style="font-size: 14px;">Danh sách câu hỏi</strong>
+                        <span id="pal-total-lbl" style="font-size: 12px; color: var(--text-muted);">143 câu</span>
+                    </div>
+                    <div class="palette-legend">
+                        <div class="legend-item"><span class="dot" style="background:#f8fafc; border:1px solid #cbd5e1;"></span>Chưa làm</div>
+                        <div class="legend-item"><span class="dot" style="background:var(--primary);"></span>Đã chọn</div>
+                        <div class="legend-item"><span class="dot" style="background:var(--success);"></span>Đúng</div>
+                        <div class="legend-item"><span class="dot" style="background:var(--danger);"></span>Sai</div>
+                        <div class="legend-item" style="grid-column: span 2;"><span class="dot" style="background:#f59e0b;"></span>Có gắn cờ xem lại</div>
+                    </div>
+                    <div id="qz-palette" class="palette-grid"></div>
+                </aside>
+            </div>
+        </section>
+
+        <!-- ========================================== -->
+        <!-- 3. MÀN HÌNH KẾT QUẢ & XEM LẠI BÀI LÀM      -->
+        <!-- ========================================== -->
+        <section id="view-result" class="hidden">
+            <div class="result-header">
+                <div>
+                    <div style="font-size: 13px; color: #93c5fd; font-weight: 700; margin-bottom: 4px;">KẾT QUẢ BÀI KIỂM TRA</div>
+                    <h2 id="res-heading" style="font-size: 26px; font-weight: 800;">Hoàn thành bài làm!</h2>
+                    <p id="res-meta" style="font-size: 14px; color: #cbd5e1; margin-top: 4px;">Thời gian: 00:00</p>
+                </div>
+                <div class="score-box">
+                    <div style="text-align: center;">
+                        <div style="font-size: 11px; text-transform: uppercase; color: #cbd5e1; font-weight: 700;">Điểm hệ 10</div>
+                        <div id="res-score" class="score-big">0.0</div>
+                    </div>
+                    <div style="width: 1px; height: 42px; background: rgba(255,255,255,0.2);"></div>
+                    <div style="text-align: center;">
+                        <div style="font-size: 11px; text-transform: uppercase; color: #cbd5e1; font-weight: 700;">Số câu đúng</div>
+                        <div style="font-size: 24px; font-weight: 800;"><span id="res-ok" style="color: #6ee7b7;">0</span>/<span id="res-tot">0</span></div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card" style="margin-bottom: 20px;">
+                <div class="grid-3" style="margin-bottom: 16px;">
+                    <div class="control-box" style="background: var(--success-bg); border-color: var(--success-border); text-align: center;">
+                        <div style="font-size: 12px; font-weight: 700; color: var(--success);">TRẢ LỜI ĐÚNG</div>
+                        <div id="res-box-ok" style="font-size: 24px; font-weight: 800; color: var(--success);">0</div>
+                    </div>
+                    <div class="control-box" style="background: var(--danger-bg); border-color: var(--danger-border); text-align: center;">
+                        <div style="font-size: 12px; font-weight: 700; color: var(--danger);">TRẢ LỜI SAI</div>
+                        <div id="res-box-err" style="font-size: 24px; font-weight: 800; color: var(--danger);">0</div>
+                    </div>
+                    <div class="control-box" style="text-align: center;">
+                        <div style="font-size: 12px; font-weight: 700; color: var(--text-secondary);">CHƯA LÀM</div>
+                        <div id="res-box-skip" style="font-size: 24px; font-weight: 800; color: var(--text-primary);">0</div>
+                    </div>
+                </div>
+
+                <div style="display: flex; flex-wrap: wrap; gap: 10px; justify-content: flex-end;">
+                    <button class="btn btn-secondary" onclick="goHomeDirectly()">Về trang chủ</button>
+                    <button class="btn btn-primary" onclick="retryCurrentSet()">Làm lại đề này</button>
+                    <button id="btn-retry-wrong" class="btn btn-danger" onclick="retryWrongOnly()">Làm lại các câu sai (<span id="res-wrong-btn-cnt">0</span>)</button>
+                </div>
+            </div>
+
+            <div class="card">
+                <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px; margin-bottom: 16px; padding-bottom: 12px; border-bottom: 1px solid var(--border-color);">
+                    <h3 style="font-size: 17px; font-weight: 800;">Chi tiết đáp án từng câu</h3>
+                    <div style="display: flex; gap: 8px; flex-wrap: wrap;">
+                        <button class="btn btn-primary" id="flt-all" onclick="renderReviewList('all')">Tất cả</button>
+                        <button class="btn btn-secondary" id="flt-wrong" onclick="renderReviewList('wrong')">Câu sai & Chưa làm</button>
+                        <button class="btn btn-secondary" id="flt-correct" onclick="renderReviewList('correct')">Câu đúng</button>
+                    </div>
+                </div>
+                <div id="res-review-list"></div>
+            </div>
+        </section>
+
+        <!-- ========================================== -->
+        <!-- 4. MÀN HÌNH TRA CỨU NGÂN HÀNG CÂU HỎI      -->
+        <!-- ========================================== -->
+        <section id="view-bank" class="card hidden">
+            <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px; margin-bottom: 18px;">
+                <div>
+                    <h2 style="font-size: 20px; font-weight: 800;">Ngân hàng 143 câu hỏi & Đáp án gạch chân gốc</h2>
+                    <p style="font-size: 13px; color: var(--text-secondary);">Phương án màu xanh gạch chân là đáp án đúng theo tài liệu bạn đã gửi.</p>
+                </div>
+                <button class="btn btn-primary" onclick="goHomeDirectly()">← Quay lại làm bài</button>
+            </div>
+
+            <div class="bank-toolbar">
+                <input type="text" id="bank-search" placeholder="Nhập từ khóa câu hỏi hoặc đáp án để tìm nhanh..." oninput="filterBankList()">
+                <select id="bank-chap-filter" onchange="filterBankList()">
+                    <option value="all">Tất cả các chương (143 câu)</option>
+                    <option value="1">Chương 1 (24 câu)</option>
+                    <option value="2">Chương 2 (70 câu)</option>
+                    <option value="3">Chương 3 (49 câu)</option>
+                </select>
+            </div>
+
+            <div id="bank-count-info" style="font-size: 13px; font-weight: 600; color: var(--text-muted); margin-bottom: 12px;">
+                Hiển thị 143 câu hỏi
+            </div>
+            <div id="bank-list-container"></div>
+        </section>
+
+    </main>
+
+    <!-- Custom Modal -->
+    <div id="app-modal" class="modal-backdrop hidden">
+        <div class="modal-dialog">
+            <div id="modal-title" class="modal-title">Xác nhận</div>
+            <div id="modal-body" class="modal-body">Nội dung xác nhận</div>
+            <div class="modal-footer">
+                <button id="modal-cancel" class="btn btn-secondary" onclick="closeModal()">Hủy</button>
+                <button id="modal-ok" class="btn btn-primary">Đồng ý</button>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        Ôn tập trắc nghiệm Triết học Mác – Lênin • Toàn bộ 143 câu hỏi và đáp án gạch chân đã được kiểm tra chính xác theo tài liệu gốc.
+    </footer>
+
+    <script>
+        // ============================================================
+        // NGÂN HÀNG 143 CÂU HỎI CHUẨN XÁC THEO FILE GỐC (ĐÁP ÁN GẠCH CHÂN)
+        // ============================================================
+        const QUESTIONS_DB = [
+            // CHƯƠNG 1: Khái luận về triết học và triết học Mác – Lênin (24 câu)
+            { code: "Chương 1 - Câu 1", chapter: 1, q: "Triết học là gì?", opts: ["Triết học là tri thức về thế giới tự nhiên.", "Triết học là tri thức về tự nhiên và xã hội.", "Triết học là tri thức lý luận của con người về thế giới.", "Triết học là hệ thống tri thức lý luận chung nhất của con người thế giới và vị trí của con người trong thế giới đó."], ans: 3 },
+            { code: "Chương 1 - Câu 2", chapter: 1, q: "Định nghĩa “Vấn đề cơ bản lớn của mọi triết học, đặc biệt là của triết học hiện đại, là vấn đề quan hệ giữa tư duy với tồn” là của ai?", opts: ["C. Mác.", "Ph. Ăngghen.", "V.I. Lênin", "C. Mác và Ph. Ăngghen."], ans: 1 },
+            { code: "Chương 1 - Câu 3", chapter: 1, q: "Có mấy vấn đề cơ bản của triết học?", opts: ["1", "2", "3", "4"], ans: 0 },
+            { code: "Chương 1 - Câu 4", chapter: 1, q: "Triết học ra đời từ bao giờ?", opts: ["Vào khoảng từ thế kỷ VIII đến thế kỷ VI trước công nguyên tại các trung tâm văn minh lớn của nhân loại.", "Vào thế kỷ XIX ở Châu Âu.", "Trước khi xã hội xuất hiện giai cấp.", "Ngay từ khi con người xuất hiện."], ans: 0 },
+            { code: "Chương 1 - Câu 5", chapter: 1, q: "Cơ sở để phân chia các trường phái triết học thành thuyết khả tri, bất khả tri và chủ nghĩa hoài nghi là:", opts: ["Cách giải quyết mặt thứ hai của vấn đề cơ bản của triết học.", "Cách giải quyết vấn đề tồn tại xã hội và ý thức xã hội.", "Cách giải quyết mặt thứ nhất của vấn đề cơ bản của triết học.", "Cách giải quyết vấn đề thực tiễn."], ans: 0 },
+            { code: "Chương 1 - Câu 6", chapter: 1, q: "Theo Ph. Ăngghen: “Vấn đề cơ bản lớn của toàn bộ triết học, nhất là triết học hiện đại, là vấn đề mối quan hệ giữa tư duy và tồn tại”. Vậy tồn tại ở đây là gì?", opts: ["Vật chất.", "Tư duy.", "Hiện thực.", "Tinh thần khách quan."], ans: 0 },
+            { code: "Chương 1 - Câu 7", chapter: 1, q: "Mặt thứ hai của vấn đề cơ bản của triết học trả lời cho câu hỏi:", opts: ["Con người có khả năng nhận thức thế giới hay không?", "Giữa vật chất và ý thức thì cái nào có trước, cái nào có sau, cái nào quyết định cái nào?", "Vật chất có tồn tại vĩnh viễn hay không?", "Vật chất tồn tại dưới những dạng nào?"], ans: 0 },
+            { code: "Chương 1 - Câu 8", chapter: 1, q: "Vấn đề cơ bản của triết học là:", opts: ["Vấn đề linh hồn và thể xác.", "Vấn đề mối quan hệ giữa vật chất và ý thức.", "Vấn đề quan hệ giữa con người và thế giới xung quanh.", "Vấn đề lôgic cú pháp của ngôn ngữ."], ans: 1 },
+            { code: "Chương 1 - Câu 9", chapter: 1, q: "Mặt thứ nhất vấn đề cơ bản của triết học trả lời cho câu hỏi:", opts: ["Con người có khả năng nhận thức thế giới hay không?", "Giữa vật chất và ý thức, cái nào có trước, cái nào có sau, cái nào quyết định cái nào?", "Vấn đề quan hệ giữa vật chất và ý thức như thế nào?", "Vấn đề quan hệ giữa tư duy và tồn tại như thế nào?"], ans: 1 },
+            { code: "Chương 1 - Câu 10", chapter: 1, q: "Chức năng của triết học Mác - Lênin là:", opts: ["Chức năng chú giải văn bản.", "Chức năng làm sáng tỏ cấu trúc ngôn ngữ.", "Chức năng khoa học của các khoa học.", "Chức năng thế giới quan và phương pháp luận."], ans: 3 },
+            { code: "Chương 1 - Câu 11", chapter: 1, q: "Trong lĩnh vực triết học, C. Mác và Ph. Ăngghen kế thừa trực tiếp những lý luận nào sau đây:", opts: ["Chủ nghĩa duy vật cổ đại.", "Thuyết nguyên tử.", "Phép biện chứng trong triết học của Hegel và quan niệm duy vật trong triết học của Feuerbach.", "Chủ nghĩa duy vật thế kỷ XVII - XVIII."], ans: 2 },
+            { code: "Chương 1 - Câu 12", chapter: 1, q: "Đâu không phải là tiền đề khoa học tự nhiên cho sự ra đời triết học Mác?", opts: ["Định luật bảo toàn và chuyển hóa năng lượng.", "Thuyết tế bào.", "Thuyết tiến hóa.", "Định luật vạn vật hấp dẫn."], ans: 3 },
+            { code: "Chương 1 - Câu 13", chapter: 1, q: "Cơ sở để phân chia các trào lưu triết học thành chủ nghĩa duy vật và chủ nghĩa duy tâm là:", opts: ["Cách giải quyết mặt thứ hai của vấn đề cơ bản của triết học.", "Cách giải quyết mối quan hệ giữa linh hồn và thể xác.", "Cách giải quyết mặt thứ nhất vấn đề cơ bản của triết học.", "Quan điểm lý luận nhận thức."], ans: 2 },
+            { code: "Chương 1 - Câu 14", chapter: 1, q: "Cho rằng vật chất là phức hợp của những cảm giác của con người, đó là quan điểm của:", opts: ["Chủ nghĩa duy tâm khách quan.", "Chủ nghĩa duy tâm chủ quan.", "Chủ nghĩa duy vật biện chứng.", "Chủ nghĩa duy vật siêu hình."], ans: 1 },
+            { code: "Chương 1 - Câu 15", chapter: 1, q: "Đâu là tiền đề lý luận trực tiếp của triết học Mác – Lênin?", opts: ["Triết học cổ điển Đức.", "Chủ nghĩa duy vật siêu hình thế kỷ XVII-XVIII.", "Triết học duy vật cổ đại.", "Triết học khai sáng Pháp."], ans: 0 },
+            { code: "Chương 1 - Câu 16", chapter: 1, q: "C. Mác và Ph. Ăngghen đã trực tiếp kế thừa di sản tư tưởng của những nhà triết học cổ điển Đức nào để xây dựng học thuyết của mình:", opts: ["G.W.F. Hegel và L. Feuerbach.", "I. Kant và G.W.F. Hegel.", "L. Feuerbach và I. Kant.", "G.W.F. Hegel và F. Schelling."], ans: 0 },
+            { code: "Chương 1 - Câu 17", chapter: 1, q: "Chức năng phương pháp luận của triết học Mác - Lênin được hiểu là:", opts: ["Là phương pháp tối ưu, vạn năng để nhận thức thế giới.", "Cung cấp những nguyên tắc chung nhất để định hướng hoạt động nhận thức và thực tiễn.", "Thay thế các phương pháp nghiên cứu trong các khoa học cụ thể.", "Là lý luận về phương pháp của các khoa học."], ans: 1 },
+            { code: "Chương 1 - Câu 18", chapter: 1, q: "Đâu là một trong những phát kiến vĩ đại của C. Mác?", opts: ["Chủ nghĩa duy vật biện chứng.", "Chủ nghĩa duy vật lịch sử.", "Lý luận nhận thức.", "Phép biện chứng duy vật."], ans: 1 },
+            { code: "Chương 1 - Câu 19", chapter: 1, q: "G.W.F. Hegel là triết gia thuộc trường phái triết học nào?", opts: ["Chủ nghĩa duy tâm chủ quan.", "Chủ nghĩa duy tâm khách quan.", "Chủ nghĩa duy vật biện chứng.", "Chủ nghĩa duy vật siêu hình."], ans: 1 },
+            { code: "Chương 1 - Câu 20", chapter: 1, q: "Đâu là tiền đề khoa học tự nhiên của triết học Mác?", opts: ["Định luật bảo toàn và chuyển hóa năng lượng, thuyết nguyên tử, thuyết tế bào.", "Định luật bảo toàn và chuyển hóa năng lượng, thuyết tương đối, thuyết tiến hóa.", "Định luật bảo toàn và chuyển hóa năng lượng, thuyết tiến hóa, thuyết tế bào.", "Định luật bảo toàn và chuyển hóa năng lượng, cơ học lượng tử, thuyết tế bào."], ans: 2 },
+            { code: "Chương 1 - Câu 21", chapter: 1, q: "Những nhà triết học phủ nhận khả năng nhận thức thế giới của con người thuộc trường phái triết học nào?", opts: ["Thuyết khả tri.", "Thuyết bất khả tri.", "Chủ nghĩa duy vật.", "Chủ nghĩa hoài nghi."], ans: 1 },
+            { code: "Chương 1 - Câu 22", chapter: 1, q: "Cơ sở khoa học tự nhiên của quan niệm “con người là sản phẩm của quá trình phát triển lâu dài của giới tự nhiên” là:", opts: ["Thuyết tế bào.", "Thuyết tiến hóa.", "Thuyết di truyền.", "Thuyết biến dị."], ans: 1 },
+            { code: "Chương 1 - Câu 23", chapter: 1, q: "Tác phẩm nào sau đây đánh dấu sự ra đời của chủ nghĩa Mác với tư cách một hệ thống?", opts: ["Gia đình thần thánh.", "Hệ tư tưởng Đức.", "Sự khốn cùng của triết học.", "Tuyên ngôn của Đảng Cộng sản."], ans: 3 },
+            { code: "Chương 1 - Câu 24", chapter: 1, q: "Triết gia L. Feuerbach thuộc trường phái triết học nào?", opts: ["Chủ nghĩa duy tâm.", "Thuyết bất khả tri.", "Chủ nghĩa duy vật.", "Chủ nghĩa hoài nghi."], ans: 2 },
+
+            // CHƯƠNG 2: Chủ nghĩa duy vật biện chứng (70 câu - giữ đúng đánh số tài liệu gốc)
+            { code: "Chương 2 - Câu 1", chapter: 2, q: "Thuộc tính cơ bản nhất, phổ biến nhất của vật chất là:", opts: ["Tồn tại chủ quan.", "Tồn tại khách quan.", "Phụ thuộc vào ý thức của con người.", "Tồn tại lệ thuộc vào cảm giác."], ans: 1 },
+            { code: "Chương 2 - Câu 2", chapter: 2, q: "Nguồn gốc tự nhiên của ý thức là:", opts: ["Bộ óc người và thế giới khách quan tác động lên bộ óc người.", "Cái vốn có trong bộ óc của con người.", "Quà tặng của Thượng đế.", "Sự phát triển của sản xuất."], ans: 0 },
+            { code: "Chương 2 - Câu 3", chapter: 2, q: "Theo quan điểm của chủ nghĩa duy vật biện chứng:", opts: ["Bộ óc người sinh ra ý thức giống như “gan tiết ra mật”.", "Bộ óc người là cơ quan vật chất của ý thức.", "Ý thức không phải là chức năng của bộ óc người.", "Ý thức là thuộc tính của mọi dạng vật chất."], ans: 1 },
+            { code: "Chương 2 - Câu 4", chapter: 2, q: "Từ nguyên lý về sự phát triển của phép biện chứng duy vật, chúng ta rút ra nguyên tắc phương pháp luận nào cho hoạt động nhận thức và thực tiễn?", opts: ["Nguyên tắc toàn diện.", "Nguyên tắc khách quan.", "Nguyên tắc thực tiễn.", "Nguyên tắc phát triển."], ans: 3 },
+            { code: "Chương 2 - Câu 5", chapter: 2, q: "Theo quan điểm của triết học Mác – Lênin:", opts: ["Vận động và đứng im phải được quan niệm là tuyệt đối.", "Vận động và đứng im chỉ là tương đối, tạm thời.", "Vận động là tuyệt đối, đứng im là tương đối, tạm thời.", "Đứng im là tuyệt đối, vận động là tương đối."], ans: 2 },
+            { code: "Chương 2 - Câu 6", chapter: 2, q: "Nguyên tắc phương pháp luận được rút ra từ nguyên lý về mối liên hệ phổ biến của phép biện chứng duy vật là:", opts: ["Nguyên tắc phát triển.", "Nguyên tắc thực tiễn.", "Nguyên tắc khách quan.", "Nguyên tắc toàn diện."], ans: 3 },
+            { code: "Chương 2 - Câu 7", chapter: 2, q: "Quy luật nào được coi là hạt nhân của phép biện chứng duy vật?", opts: ["Quy luật từ những thay đổi về lượng dẫn đến những thay đổi về chất và ngược lại.", "Quy luật thống nhất và đấu tranh của các mặt đối lập.", "Quy luật phủ định của phủ định.", "Quy luật nhận thức."], ans: 1 },
+            { code: "Chương 2 - Câu 8", chapter: 2, q: "Quy luật phủ định của phủ định nói lên đặc tính nào của sự phát triển?", opts: ["Cách thức của sự vận động và phát triển.", "Khuynh hướng của sự vận động và phát triển.", "Nguồn gốc của sự vận động và phát triển.", "Động lực của sự vận động và phát triển."], ans: 1 },
+            { code: "Chương 2 - Câu 9", chapter: 2, q: "Việc không dám thực hiện những bước nhảy cần thiết khi tích lũy về lượng đã đạt đến giới hạn độ là biểu hiện của xu hướng nào?", opts: ["Nóng vội.", "Bảo thủ.", "Chủ quan.", "Tiến bộ"], ans: 1 },
+            { code: "Chương 2 - Câu 10", chapter: 2, q: "Theo quan điểm của triết học Mác - Lênin, nguyên nhân là:", opts: ["Sự tác động lẫn nhau giữa các mặt trong cùng một sự vật.", "Sự tác động lẫn nhau giữa các sự vật.", "Sự tác động lẫn nhau giữa các mặt trong một sự vật hoặc giữa các sự vật với nhau, gây ra một biến đổi nhất định nào đó.", "Một hiện tượng có trước kết quả."], ans: 2 },
+            { code: "Chương 2 - Câu 11", chapter: 2, q: "Hạt nhân quan trọng của ý thức là:", opts: ["Tình cảm.", "Ý chí.", "Niềm tin.", "Tri thức."], ans: 3 },
+            { code: "Chương 2 - Câu 12", chapter: 2, q: "Ý thức có thể tác động tới đời sống xã hội thông qua hoạt động nào dưới đây?", opts: ["Hoạt động tư duy.", "Hoạt động nhận thức.", "Hoạt động thực tiễn.", "Hoạt động khoa học."], ans: 2 },
+            { code: "Chương 2 - Câu 13", chapter: 2, q: "Việc không tôn trọng quá trình tích lũy về lượng ở mức độ cần thiết cho sự biến đổi về chất là biểu hiện của xu hướng nào?", opts: ["Nóng vội.", "Bảo thủ.", "Khách quan.", "Tiến bộ"], ans: 0 },
+            { code: "Chương 2 - Câu 14", chapter: 2, q: "Vai trò của quy luật “thống nhất và đấu tranh của các mặt đối lập” là chỉ ra:", opts: ["Nguồn gốc của sự vận động và phát triển.", "Xu hướng của sự vận động và phát triển.", "Cách thức của sự vận động và phát triển.", "Con đường của sự vận động và phát triển."], ans: 0 },
+            { code: "Chương 2 - Câu 15", chapter: 2, q: "Sự thống nhất giữa lượng và chất được thể hiện trong phạm trù nào?", opts: ["Độ.", "Điểm nút.", "Bước nhảy.", "Chuyển hóa."], ans: 0 },
+            { code: "Chương 2 - Câu 16", chapter: 2, q: "V.I. Lênin đã đưa ra định nghĩa phạm trù vật chất trong tác phẩm nào?", opts: ["Bút ký triết học.", "Nhà nước và cách mạng.", "Chủ nghĩa duy vật và chủ nghĩa kinh nghiệm phê phán.", "Làm gì?"], ans: 2 },
+            { code: "Chương 2 - Câu 17", chapter: 2, q: "Theo Ph. Ăngghen, thế giới thống nhất ở:", opts: ["Tinh thần.", "Thượng đế.", "Tính vật chất.", "Con người."], ans: 2 },
+            { code: "Chương 2 - Câu 18", chapter: 2, q: "Nguồn gốc đóng vai trò quyết định đối với sự ra đời của ý thức là:", opts: ["Nguồn gốc tự nhiên.", "Nguồn gốc sinh học.", "Nguồn gốc xã hội.", "Nguồn gốc tinh thần."], ans: 2 },
+            { code: "Chương 2 - Câu 19", chapter: 2, q: "Câu tục ngữ nào sau đây phản ánh nội dung quyết định hình thức?", opts: ["Nước chảy đá mòn.", "Xanh vỏ đỏ lòng.", "Tốt gỗ hơn tốt nước sơn.", "Ở bầu thì tròn, ở ống thì dài."], ans: 2 },
+            { code: "Chương 2 - Câu 20", chapter: 2, q: "Mối quan hệ giữa cái chung và cái riêng trong triết học Mác – Lênin là:", opts: ["Chỉ có cái chung tồn tại thực còn cái riêng không tồn tại.", "Chỉ có cái riêng tồn tại thực còn cái chung chỉ là tên gọi trống rỗng.", "Cái chung và cái riêng cùng tồn tại khách quan và giữa chúng có mối quan hệ hữu cơ với nhau.", "Cái chung là cái bao trùm toàn bộ cái riêng"], ans: 2 },
+            { code: "Chương 2 - Câu 21", chapter: 2, q: "Những hình thức cơ bản của nhận thức cảm tính là:", opts: ["Khái niệm và suy luận.", "Cảm giác, tri giác và khái niệm.", "Cảm giác, tri giác và suy luận.", "Cảm giác, tri giác và biểu tượng."], ans: 3 },
+            { code: "Chương 2 - Câu 22", chapter: 2, q: "Chủ nghĩa duy vật biện chứng quan niệm:", opts: ["Vận động và đứng im chỉ là tương đối, tạm thời.", "Vận động là tuyệt đối, đứng im là tương đối, tạm thời.", "Đứng im là tuyệt đối, vận động là tương đối.", "Vận động và đứng im là tương đối."], ans: 1 },
+            { code: "Chương 2 - Câu 23", chapter: 2, q: "Câu chuyện dân gian nào sau đây đưa ra bài học về sự cần thiết phải có quan điểm toàn diện trong nhận thức?", opts: ["Đẽo cày giữa đường.", "Thầy bói xem voi.", "Trí khôn của ta đây.", "Cóc kiện trời."], ans: 1 },
+            { code: "Chương 2 - Câu 24", chapter: 2, q: "Phạm trù nào của triết học Mác - Lênin dùng để chỉ khoảng giới hạn trong đó sự thay đổi về lượng chưa làm thay đổi chất căn bản của sự vật?", opts: ["Điểm nút.", "Bước nhảy.", "Độ.", "Chất."], ans: 2 },
+            { code: "Chương 2 - Câu 25", chapter: 2, q: "Việc không tôn trọng quá trình tích luỹ về lượng ở mức độ cần thiết cho sự biến đổi về chất là biểu hiện của xu hướng nào?", opts: ["Tả khuynh.", "Hữu khuynh.", "Vừa tả khuynh vừa hữu khuynh.", "Không tả khuynh, không hữu khuynh."], ans: 0 },
+            { code: "Chương 2 - Câu 26", chapter: 2, q: "Quy luật nào nói về nguồn gốc, động lực của sự vận động và phát triển?", opts: ["Quy luật lượng đổi - chất đổi.", "Quy luật mâu thuẫn biện chứng.", "Quy luật phủ định của phủ định.", "Quy luật đồng nhất."], ans: 1 },
+            { code: "Chương 2 - Câu 27", chapter: 2, q: "Theo quan điểm của chủ nghĩa duy vật biện chứng, vật chất là:", opts: ["Thực tại khách quan và chủ quan, được ý thức phản ánh.", "Tinh thần khách quan.", "Thực tại khách quan độc lập với ý thức, không phụ thuộc vào ý thức.", "Thực tại khách quan không nhận thức được."], ans: 2 },
+            { code: "Chương 2 - Câu 28", chapter: 2, q: "Nguồn gốc xã hội của ý thức bao gồm những yếu tố nào?", opts: ["Lao động và ngôn ngữ.", "Bộ óc người và thế giới khách quan tác động lên bộ óc người.", "Ngôn ngữ và bộ óc người.", "Lao động, ngôn ngữ, bộ óc người và thế giới khách quan."], ans: 0 },
+            { code: "Chương 2 - Câu 29", chapter: 2, q: "Quy luật nào sau đây được coi là hạt nhân của phép biện chứng?", opts: ["Quy luật phủ định của phủ định.", "Quy luật từ những thay đổi về lượng dẫn đến những thay đổi về chất và ngược lại.", "Quy luật thống nhất và đấu tranh giữa các mặt đối lập.", "Quy luật tự nhiên và xã hội."], ans: 2 },
+            { code: "Chương 2 - Câu 30", chapter: 2, q: "Câu chuyện dân gian nào dưới đây cho rằng trí tuệ, ý thức là đặc tính riêng có của con người?", opts: ["Đẽo cày giữa đường.", "Thầy bói xem voi.", "Trí khôn của ta đây.", "Cóc kiện trời."], ans: 2 },
+            { code: "Chương 2 - Câu 31", chapter: 2, q: "Theo Ph. Ăngghen, tính thống nhất vật chất của thế giới được chứng minh bởi:", opts: ["Thực tiễn lịch sử.", "Thực tiễn xã hội.", "Sự phát triển lâu dài và khó khăn của triết học và khoa học tự nhiên.", "Các nhà triết học duy vật."], ans: 2 },
+            { code: "Chương 2 - Câu 32", chapter: 2, q: "Theo quan điểm của chủ nghĩa duy vật biện chứng:", opts: ["Ý thức chỉ có ở con người.", "Động vật bậc cao cũng có thể có ý thức như con người.", "Người máy cũng có ý thức như con người.", "Ý thức là thuộc tính của mọi dạng vật chất."], ans: 0 },
+            { code: "Chương 2 - Câu 33", chapter: 2, q: "Nhận thức lý tính được thực hiện dưới những hình thức nào?", opts: ["Cảm giác, tri giác và biểu tượng.", "Khái niệm, suy luận, biểu tượng.", "Khái niệm, phán đoán, suy luận.", "Tri giác, biểu tượng, khái niệm."], ans: 2 },
+            { code: "Chương 2 - Câu 34", chapter: 2, q: "Quy luật từ “sự thay đổi về lượng dẫn đến thay đổi về chất và ngược lại” nói lên đặc tính nào của sự phát triển?", opts: ["Khuynh hướng của sự vận động và phát triển.", "Cách thức của sự vận động và phát triển.", "Nguồn gốc của sự vận động và phát triển.", "Động lực của sự vận động và phát triển."], ans: 1 },
+            { code: "Chương 2 - Câu 35", chapter: 2, q: "Theo triết học Mác – Lênin:", opts: ["Nguồn gốc của vận động là ở trong bản thân sự vật, hiện tượng, do sự tác động của các mặt, các yếu tố trong sự vật, hiện tượng gây ra.", "Nguồn gốc của sự vận động là do ý thức tinh thần tư tưởng quyết định.", "Nguồn gốc của sự vận động là do sự tương tác hay sự tác động ở bên ngoài sự vật, hiện tượng.", "Vận động là kết quả do “cái hích của Thượng đế” tạo ra."], ans: 0 },
+            { code: "Chương 2 - Câu 36", chapter: 2, q: "Sự đấu tranh của các mặt đối lập là:", opts: ["Tạm thời.", "Tuyệt đối.", "Tương đối.", "Vừa tuyệt đối vừa tương đối."], ans: 1 },
+            { code: "Chương 2 - Câu 37", chapter: 2, q: "Phủ định biện chứng có tính:", opts: ["Chủ quan.", "Thống nhất.", "Khách quan và kế thừa.", "Vừa chủ quan vừa khách quan."], ans: 2 },
+            { code: "Chương 2 - Câu 38", chapter: 2, q: "Luận điểm: “Từ trực quan sinh động đến tư duy trừu tượng và từ tư duy trừu tượng đến thực tiễn, đó là con đường biện chứng của sự nhận thức chân lý, nhận thức thực tại khách quan” là của triết gia nào?", opts: ["C. Mác.", "V.I. Lênin.", "Ph. Ăngghen.", "G.W.F. Hegel"], ans: 1 },
+            { code: "Chương 2 - Câu 39", chapter: 2, q: "Mối quan hệ giữa cái chung với cái riêng trong quan niệm của triết học Mác – Lênin:", opts: ["Cái chung chỉ tồn tại trong cái riêng.", "Cái chung nằm ngoài cái riêng, bao trùm toàn bộ cái riêng.", "Cái chung và cái riêng không có mối quan hệ gì mới nhau.", "Cái chung tồn tại tại chủ quan, còn cái riêng tồn tại khách quan."], ans: 0 },
+            { code: "Chương 2 - Câu 40", chapter: 2, q: "Có mấy quy luật cơ bản của phép biện chứng duy vật?", opts: ["1", "2", "3", "6."], ans: 2 },
+            { code: "Chương 2 - Câu 41", chapter: 2, q: "Từ nguyên lý về mối liên hệ phổ biến của phép biện chứng duy vật, chúng ta rút ra nguyên tắc phương pháp luận nào cho hoạt động nhận thức và thực tiễn?", opts: ["Nguyên tắc khách quan.", "Nguyên tắc toàn diện.", "Nguyên tắc phát triển.", "Nguyên tắc thực tiễn."], ans: 1 },
+            { code: "Chương 2 - Câu 42", chapter: 2, q: "Theo quan điểm của triết học Mác – Lênin:", opts: ["Sự phân biệt giữa lượng và chất chỉ là tương đối.", "Chất và lượng tồn tại một cách chủ quan.", "Chất của sự vật không phụ thuộc vào phương thức liên kết giữa các yếu tố cấu thành sự vật.", "Lượng và chất của sự vật không có mối quan hệ gì với nhau."], ans: 0 },
+            { code: "Chương 2 - Câu 43", chapter: 2, q: "Hình thức nào là hình thức đầu tiên của giai đoạn nhận thức cảm tính?", opts: ["Khái niệm.", "Biểu tượng.", "Cảm giác.", "Tri giác."], ans: 2 },
+            { code: "Chương 2 - Câu 44", chapter: 2, q: "Thực tiễn là gì?", opts: ["Là hoạt động tinh thần của con người.", "Là hoạt động vật chất thuần túy của con người.", "Là hoạt động nhận thức có mục đích mang tính lịch sử - xã hội của con người nhằm cải tạo tự nhiên và xã hội.", "Là hoạt động vật chất có mục đích mang tính lịch sử - xã hội của con người nhằm cải tạo tự nhiên và xã hội."], ans: 3 },
+            { code: "Chương 2 - Câu 45", chapter: 2, q: "Có mấy nguồn gốc ra đời ý thức?", opts: ["1.", "2.", "3.", "4."], ans: 1 },
+            { code: "Chương 2 - Câu 46", chapter: 2, q: "Nguồn gốc vận động của thế giới vật chất là do:", opts: ["Cú hích của Thượng đế.", "Sự thống nhất và đấu tranh của các mặt đối lập.", "Sự phủ định của phủ định.", "Ý chí của con người."], ans: 1 },
+            { code: "Chương 2 - Câu 48", chapter: 2, q: "Xác định câu đúng nhất theo quan điểm của triết học Mác - Lênin:", opts: ["Phát triển của sự vật có tính kế thừa nhưng trên cơ sở có phê phán, lọc bỏ, cải tạo cái cũ.", "Phát triển của sự vật có tính kế thừa nhưng đó là sự kế thừa nguyên xi cái cũ.", "Phát triển của sự vật không có tính kế thừa.", "Phát triển của sự vật chỉ là sự lắp ghép từ cái cũ sang cái mới một cách máy móc về mặt hình thức."], ans: 0 },
+            { code: "Chương 2 - Câu 49", chapter: 2, q: "Cơ sở lý luận của nguyên tắc toàn diện là:", opts: ["Nguyên lý về mối liên hệ phổ biến.", "Nguyên lý về sự phát triển.", "Lý luận nhận thức duy vật biện chứng.", "Ba quy luật của phép biện chứng duy vật."], ans: 0 },
+            { code: "Chương 2 - Câu 50", chapter: 2, q: "Quan điểm của chủ nghĩa duy vật biện chứng về nguồn gốc xã hội của ý thức:", opts: ["Ý thức là phẩm tiến hóa của tự nhiên.", "Nguồn gốc xã hội của ý thức là bộ óc người và thế giới khách quan tác động vào bộ óc người.", "Ý thức của con người là quà tặng của Thượng đế.", "Lao động và ngôn ngữ là hai sức kích thích chủ yếu hình thành nên ý thức con người."], ans: 3 },
+            { code: "Chương 2 - Câu 51", chapter: 2, q: "Trong các thành tố cấu thành ý thức, đâu là yếu tố đóng vai trò quan trọng nhất:", opts: ["Tình cảm.", "Ý chí.", "Tri thức.", "Niềm tin."], ans: 2 },
+            { code: "Chương 2 - Câu 53", chapter: 2, q: "Quy luật “phủ định của phủ định” chỉ ra:", opts: ["Cách thức của sự vận động và phát triển.", "Khuynh hướng của sự vận động và phát triển.", "Động lực của sự vận động và phát triển.", "Nguồn gốc của sự vận động và phát triển."], ans: 1 },
+            { code: "Chương 2 - Câu 54", chapter: 2, q: "Cơ sở lý luận của nguyên tắc phát triển là:", opts: ["Nguyên lý về mối liên hệ phổ biến.", "Nguyên lý về sự phát triển.", "Lý luận về hình thái kinh tế - xã hội.", "Lý luận nhận thức."], ans: 1 },
+            { code: "Chương 2 - Câu 56", chapter: 2, q: "Theo quan điểm triết học Mác - Lênin, khuynh hướng của sự phát triển diễn ra theo:", opts: ["Đường xoáy ốc.", "Vòng tròn khép kín.", "Đường thẳng tắp đi lên.", "Đồ thị hình sin."], ans: 0 },
+            { code: "Chương 2 - Câu 57", chapter: 2, q: "Việc không dám thực hiện những bước nhảy cần thiết khi tích luỹ về lượng đã đạt đến giới hạn Độ là biểu hiện của xu hướng nào?", opts: ["Tả khuynh.", "Hữu khuynh.", "Vừa tả khuynh vừa hữu khuynh.", "Không tả khuynh, không hữu khuynh."], ans: 1 },
+            { code: "Chương 2 - Câu 58", chapter: 2, q: "Phủ định biện chứng có tính chất:", opts: ["Chủ quan.", "Thống nhất.", "Khách quan và kế thừa.", "Vừa chủ quan vừa khách quan."], ans: 2 },
+            { code: "Chương 2 - Câu 59", chapter: 2, q: "Bản chất của ý thức theo quan điểm của chủ nghĩa duy vật biện chứng:", opts: ["Hình ảnh của thế giới chủ quan và khách quan.", "Quá trình vật chất vận động bên trong bộ não.", "Sự phản ánh tích cực, năng động, sáng tạo thế giới khách quan vào trong đầu óc con người.", "Tiếp nhận và xử lý các kích thích từ môi trường bên ngoài vào bên trong bộ não."], ans: 2 },
+            { code: "Chương 2 - Câu 60", chapter: 2, q: "Phát biểu nào sau đây về phạm trù “chất” trong quy luật chuyển hóa từ những sự thay đổi về lượng thành những sự thay đổi về chất và ngược lại là đúng?", opts: ["Chất là chất liệu của sự vật.", "Chất là bản chất của sự vật và có mối liên hệ thống nhất với hiện tượng.", "Chất là sự thống nhất hữu cơ của những thuộc tính làm cho sự vật là nó chứ không phải là cái khác.", "Chất là sự tồn tại khách quan của bản thân sự vật."], ans: 2 },
+            { code: "Chương 2 - Câu 61", chapter: 2, q: "Diễn đạt nào sau đây là đúng với quan điểm của triết học Mác - Lênin về bản chất và hiện tượng?", opts: ["Bản chất và hiện tượng đối lập nhau, tách rời nhau.", "Bản chất và hiện tượng là hai mặt vừa thống nhất, vừa đối lập với nhau.", "Bản chất và hiện tượng là sản phẩm của tư duy trừu tượng.", "Bản chất và hiện tượng là sản phẩm của ý niệm."], ans: 1 },
+            { code: "Chương 2 - Câu 62", chapter: 2, q: "Nhận thức cảm tính được thực hiện dưới các hình thức nào?", opts: ["Khái niệm và suy luận.", "Cảm giác, tri giác và khái niệm.", "Cảm giác, tri giác, suy luận.", "Cảm giác, tri giác và biểu tượng."], ans: 3 },
+            { code: "Chương 2 - Câu 63", chapter: 2, q: "Tư tưởng nôn nóng, đốt cháy giai đoạn phản ánh trực tiếp việc không vận dụng đúng quy luật nào trong phép biện chứng duy vật?", opts: ["Quy luật từ những thay đổi về lượng dẫn đến những thay đổi về chất và ngược lại.", "Quy luật thống nhất và đấu tranh của các mặt đối lập.", "Quy luật phủ định của phủ định.", "Quy luật nhận thức."], ans: 0 },
+            { code: "Chương 2 - Câu 64", chapter: 2, q: "Lựa chọn câu đúng:", opts: ["Ý thức không phải thuần túy là hiện tượng cá nhân mà là hiện tượng xã hội.", "Ý thức là một hiện tượng cá nhân.", "Ý thức không là hiện tượng cá nhân cũng không là hiện tượng xã hội.", "Ý thức của con người là sự hồi tưởng của ý niệm tuyệt đối."], ans: 0 },
+            { code: "Chương 2 - Câu 65", chapter: 2, q: "Từ nguyên lý về mối liên hệ phổ biến của phép biện chứng duy vật, chúng ta rút nguyên tắc phương pháp luận nào cho hoạt động nhận thức và thực tiễn?", opts: ["Nguyên tắc phát triển.", "Nguyên tắc toàn diện.", "Nguyên tắc khách quan.", "Nguyên tắc thực tiễn."], ans: 1 },
+            { code: "Chương 2 - Câu 67", chapter: 2, q: "Định nghĩa phạm trù vật chất của Lênin được đưa ra trong tác phẩm:", opts: ["Bút ký triết học.", "Nhà nước và cách mạng.", "Chủ nghĩa duy vật và chủ nghĩa kinh nghiệm phê phán.", "Làm gì?"], ans: 2 },
+            { code: "Chương 2 - Câu 68", chapter: 2, q: "Sự thống nhất giữa lượng và chất được thể hiện ở phạm trù nào?", opts: ["Độ.", "Điểm nút.", "Bước nhảy.", "Chuyển hóa."], ans: 0 },
+            { code: "Chương 2 - Câu 69", chapter: 2, q: "Theo quan điểm của triết học Mác – Lênin:", opts: ["Nguyên nhân và kết quả không có mối quan hệ chuyển hóa lẫn nhau.", "Một nguyên nhân chỉ có thể gây ra một kết quả.", "Một kết quả chỉ có thể do một nguyên nhân gây ra.", "Một kết quả có thể do nhiều nguyên nhân gây ra."], ans: 3 },
+            { code: "Chương 2 - Câu 70", chapter: 2, q: "Đâu là luận điểm thể hiện quan niệm của triết học Mác về mối quan hệ giữa cái chung với cái riêng?", opts: ["Cái chung chỉ tồn tại trong cái riêng.", "Cái chung nằm ngoài cái riêng, bao trùm toàn bộ cái riêng.", "Cái chung và cái riêng không có mối quan hệ gì với nhau.", "Cái chung quyết định sự tồn tại của cái riêng."], ans: 0 },
+            { code: "Chương 2 - Câu 71", chapter: 2, q: "Trong các yếu tố sau, yếu tố nào đóng vai trò quyết định sự ra đời của ý thức?", opts: ["Bộ óc người.", "Thế giới khách quan.", "Ngôn ngữ.", "Lao động."], ans: 3 },
+            { code: "Chương 2 - Câu 72", chapter: 2, q: "Vai trò của quy luật từ sự thay đổi về lượng dẫn đến thay đổi về chất và ngược lại nói lên điều gì?", opts: ["Khuynh hướng của sự vận động và phát triển.", "Cách thức của sự vận động và phát triển.", "Nguồn gốc của sự vận động và phát triển.", "Động lực của sự vận động và phát triển."], ans: 1 },
+            { code: "Chương 2 - Câu 73", chapter: 2, q: "Cơ sở lý luận của nguyên tắc tôn trọng khách quan là quan điểm của triết học Mác – Lênin về:", opts: ["Cái chung và cái riêng.", "Nguyên nhân và kết quả.", "Cơ sở hạ tầng và kiến trúc thượng tầng.", "Vật chất và ý thức."], ans: 3 },
+            { code: "Chương 2 - Câu 74", chapter: 2, q: "Theo quan niệm của triết học Mác - Lênin, phát triển là:", opts: ["Mọi sự vận động nói chung.", "Mọi sự phủ định chung.", "Sự phủ định biện chứng.", "Sự kế thừa."], ans: 2 },
+
+            // CHƯƠNG 3: Chủ nghĩa duy vật lịch sử (49 câu)
+            { code: "Chương 3 - Câu 1", chapter: 3, q: "Điền các từ còn thiếu vào câu sau: “...(1)... và...(2)... là hai mặt cơ bản, tất yếu của quá trình sản xuất”.", opts: ["Cơ sở hạ tầng/kiến trúc thượng tầng.", "Cơ sở hạ tầng/quan hệ sản xuất.", "Lực lượng sản xuất/quan hệ sản xuất.", "Lực lượng sản xuất/kiến trúc thượng tầng."], ans: 2 },
+            { code: "Chương 3 - Câu 2", chapter: 3, q: "Tiền đề xuất phát của quan điểm duy vật lịch sử là:", opts: ["Con người trừu tượng.", "Con người cảm tính.", "Con người tư duy.", "Con người hiện thực"], ans: 3 },
+            { code: "Chương 3 - Câu 3", chapter: 3, q: "Điền từ còn thiếu vào chỗ trống trong câu sau: (………) là cơ sở của sự tồn tại và phát triển của xã hội loài người, và xét đến cùng quyết định toàn bộ sự vận động, phát triển của đời sống xã hội.", opts: ["Hoạt động tinh thần.", "Sản xuất tinh thần.", "Hoạt động vật chất.", "Sản xuất vật chất."], ans: 3 },
+            { code: "Chương 3 - Câu 4", chapter: 3, q: "Theo triết học Mác – Lênin có các loại hình sản xuất xã hội cơ bản là:", opts: ["Sản xuất ra văn hóa, con người và đời sống tinh thần.", "Sản xuất ra của cải vật chất, đời sống tinh thần và nghệ thuật.", "Sản xuất vật chất, sản xuất tinh thần, sản xuất ra bản thân con người.", "Sản xuất vật chất, sản xuất tinh thần, sản xuất văn hóa."], ans: 2 },
+            { code: "Chương 3 - Câu 5", chapter: 3, q: "Tiêu chuẩn quan trọng nhất để phân biệt các thời đại kinh tế là:", opts: ["Thể chế chính trị.", "Hình thức nhà nước.", "Phương thức sản xuất vật chất.", "Hình thức tôn giáo."], ans: 2 },
+            { code: "Chương 3 - Câu 6", chapter: 3, q: "Điền từ còn thiếu vào chỗ trống trong câu sau: (………..) là tổng hợp các yếu tố vật chất và tinh thần tạo thành sức mạnh thực tiễn cải biến giới tự nhiên theo nhu cầu sinh tồn, phát triển của con người.", opts: ["Công cụ lao động.", "Lực lượng sản xuất.", "Người lao động.", "Tư liệu sản xuất."], ans: 1 },
+            { code: "Chương 3 - Câu 7", chapter: 3, q: "Lực lượng sản xuất bao gồm các yếu tố nào?", opts: ["Người lao động và tư liệu sản xuất.", "Người lao động và công cụ lao động.", "Người lao động và tư liệu lao động.", "Người lao động và đối tượng lao động."], ans: 0 },
+            { code: "Chương 3 - Câu 8", chapter: 3, q: "Trong mối quan hệ biện chứng giữa cơ sở hạ tầng và kiến trúc thượng tầng:", opts: ["Cơ sở hạ tầng quyết định kiến trúc thượng tầng.", "Cơ sở hạ tầng phụ thuộc kiến trúc thượng tầng.", "Cơ sở hạ tầng và kiến trúc thượng tầng tác động ngang nhau.", "Cơ sở hạ tầng được hình thành từ kiến trúc thượng tầng."], ans: 0 },
+            { code: "Chương 3 - Câu 9", chapter: 3, q: "Điền từ còn thiếu vào câu sau: “Khái niệm (…..) dùng để chỉ cách thức con người thực hiện trong quá trình sản xuất vật chất ở những giai đoạn lịch sử nhất định của xã hội loài người”.", opts: ["Sản xuất vật chất.", "Lực lượng sản xuất.", "Công cụ lao động.", "Phương thức sản xuất vật chất."], ans: 3 },
+            { code: "Chương 3 - Câu 10", chapter: 3, q: "Quan hệ cơ bản nhất, đóng vai trò quyết định trong hệ thống quan hệ sản xuất là:", opts: ["Quan hệ tổ chức sản xuất.", "Quan hệ quản lý sản xuất.", "Quan hệ phân phối.", "Quan hệ sở hữu về tư liệu sản xuất"], ans: 3 },
+            { code: "Chương 3 - Câu 11", chapter: 3, q: "Đâu là yếu tố quan trọng nhất trong kết cấu của hình thái kinh tế - xã hội?", opts: ["Cơ sở hạ tầng.", "Kiến trúc thượng tầng.", "Lực lượng sản xuất.", "Quan hệ sản xuất."], ans: 2 },
+            { code: "Chương 3 - Câu 12", chapter: 3, q: "Khái niệm nào dưới đây phản ánh mối quan hệ giữa con người với tự nhiên trong quá trình sản xuất?", opts: ["Lực lượng sản xuất.", "Quan hệ sản xuất.", "Cơ sở hạ tầng.", "Kiến trúc thượng tầng."], ans: 0 },
+            { code: "Chương 3 - Câu 13", chapter: 3, q: "Các thiết chế như nhà nước, đảng phái, các tổ chức chính trị... là các yếu tố thuộc phạm trù nào sau đây?", opts: ["Ý thức xã hội.", "Tồn tại xã hội.", "Cơ sở hạ tầng.", "Kiến trúc thượng tầng."], ans: 3 },
+            { code: "Chương 3 - Câu 14", chapter: 3, q: "Hạt nhân lý luận của chủ nghĩa duy vật lịch sử là:", opts: ["Biện chứng giữa cơ sở hạ tầng và kiến trúc thượng tầng.", "Biện chứng giữa tồn tại xã hội và ý thức xã hội.", "Lý luận về hình thái kinh tế - xã hội.", "Lý luận về chuyên chính vô sản."], ans: 2 },
+            { code: "Chương 3 - Câu 15", chapter: 3, q: "Trong các yếu tố của kiến trúc thượng tầng, yếu tố nào có quan hệ trực tiếp nhất với cơ sở hạ tầng?", opts: ["Triết học, tôn giáo.", "Chính trị, pháp luật.", "Đạo đức, tôn giáo.", "Khoa học, nghệ thuật."], ans: 1 },
+            { code: "Chương 3 - Câu 16", chapter: 3, q: "Quy luật cơ bản nhất, quyết định toàn bộ quá trình vận động, phát triển của lịch sử xã hội loài người là:", opts: ["Quy luật đấu tranh giai cấp.", "Quy luật quan hệ sản xuất phải phù hợp với trình độ phát triển của lực lượng sản xuất.", "Quy luật tồn tại xã hội quyết định ý thức xã hội.", "Quy luật kinh tế thị trường."], ans: 1 },
+            { code: "Chương 3 - Câu 17", chapter: 3, q: "Yếu tố nào sau đây là yếu tố cơ bản nhất của tồn tại xã hội?", opts: ["Điều kiện tự nhiên.", "Dân số.", "Phương thức sản xuất vật chất.", "Năng suất lao động."], ans: 2 },
+            { code: "Chương 3 - Câu 18", chapter: 3, q: "Nhà nước là một bộ phận thuộc khái niệm nào sau đây?", opts: ["Ý thức xã hội.", "Cơ sở hạ tầng.", "Kiến trúc thượng tầng.", "Tồn tại xã hội."], ans: 2 },
+            { code: "Chương 3 - Câu 19", chapter: 3, q: "Mối quan hệ giữa tồn tại xã hội và ý thức xã hội thực chất là biểu hiện của mối quan hệ giữa:", opts: ["Kinh tế và chính trị.", "Vật chất và ý thức trong xã hội.", "Thực tiễn và lý luận.", "Kinh tế và văn hóa."], ans: 1 },
+            { code: "Chương 3 - Câu 20", chapter: 3, q: "Thực chất của việc phát triển bỏ qua giai đoạn tư bản chủ nghĩa ở nước ta là:", opts: ["Bỏ qua toàn bộ hệ thống kinh tế tư bản chủ nghĩa.", "Bỏ qua việc xác lập sự thống trị của cơ sở hạ tầng và kiến trúc thượng tầng tư bản chủ nghĩa.", "Bỏ qua lực lượng sản xuất, quan hệ sản xuất và kiến trúc thượng tầng tư bản chủ nghĩa.", "Bỏ qua những thành tựu khoa học và công nghệ của chủ nghĩa tư bản."], ans: 1 },
+            { code: "Chương 3 - Câu 21", chapter: 3, q: "Trong mối quan hệ giữa lực lượng sản xuất và quan hệ sản xuất:", opts: ["Lực lượng sản xuất phụ thuộc vào quan hệ sản xuất.", "Lực lượng sản xuất quyết định quan hệ sản xuất.", "Lực lượng sản xuất và quan hệ sản xuất độc lập với nhau.", "Lực lượng sản xuất và quan hệ sản xuất hoàn toàn chịu sự quy định của quyền lực nhà nước."], ans: 1 },
+            { code: "Chương 3 - Câu 22", chapter: 3, q: "Quan hệ sản xuất là:", opts: ["Mối quan hệ giữa con người với đối tượng lao động.", "Mối quan hệ giữa con người với công cụ lao động.", "Mối quan hệ giữa con người với tư liệu sản xuất.", "Mối quan hệ giữa người với người trong quá trình sản xuất."], ans: 3 },
+            { code: "Chương 3 - Câu 23", chapter: 3, q: "Sự phát triển của các hình thái kinh tế - xã hội là một quá trình:", opts: ["Ngẫu nhiên.", "Hoàn toàn khách quan.", "Hoàn toàn chủ chủ.", "Lịch sử - tự nhiên"], ans: 3 },
+            { code: "Chương 3 - Câu 24", chapter: 3, q: "Sự biến đổi của quan hệ sản xuất xét đến cùng là do yếu tố nào quyết định?", opts: ["Sự phong phú của đối tượng lao động.", "Thể chế chính trị.", "Lực lượng sản xuất.", "Truyền thống văn hóa."], ans: 2 },
+            { code: "Chương 3 - Câu 25", chapter: 3, q: "Khái niệm ý thức xã hội dùng để chỉ:", opts: ["Phương diện sinh hoạt vật chất của xã hội.", "Phương diện sinh hoạt tinh thần của một giai cấp.", "Phương diện sinh hoạt tinh thần của đời sống xã hội, nảy sinh từ tồn tại xã hội và phản ánh tồn tại xã hội trong những giai đoạn nhất định.", "Những đặc trưng về tâm lý, tính cách của một cộng đồng dân tộc."], ans: 2 },
+            { code: "Chương 3 - Câu 26", chapter: 3, q: "Điền từ còn thiếu vào chỗ trống trong câu sau: “(…..) là hình thức xã hội của quá trình sản xuất”.", opts: ["Lực lượng sản xuất.", "Quan hệ sản xuất.", "Phương thức sản xuất.", "Sản xuất vật chất."], ans: 1 },
+            { code: "Chương 3 - Câu 27", chapter: 3, q: "Triết học Mác – Lênin là yếu tố thuộc về:", opts: ["Kiến trúc thượng tầng.", "Cơ sở hạ tầng.", "Tồn tại xã hội.", "Lực lượng sản xuất."], ans: 0 },
+            { code: "Chương 3 - Câu 28", chapter: 3, q: "Thực chất của quan hệ biện chứng giữa cơ sở hạ tầng và kiến trúc thượng tầng là:", opts: ["Quan hệ giữa đời sống vật chất và đời sống tinh thần.", "Quan hệ giữa tồn tại xã hội và ý thức xã hội.", "Quan hệ giữa vật chất và ý thức.", "Quan hệ giữa kinh tế và chính trị."], ans: 3 },
+            { code: "Chương 3 - Câu 29", chapter: 3, q: "Theo quan điểm của triết học Mác - Lênin, xã hội đầu tiên xuất hiện giai cấp là xã hội nào?", opts: ["Xã hội cộng sản nguyên thủy.", "Xã hội phong kiến.", "Xã hội chiếm hữu nô lệ.", "Xã hội tư bản."], ans: 2 },
+            { code: "Chương 3 - Câu 30", chapter: 3, q: "Theo quan điểm của chủ nghĩa Mác - Lênin:", opts: ["Lịch sử được quyết định bởi quần chúng nhân dân.", "Lịch sử được quyết định bởi mệnh trời.", "Lịch sử được quyết định bởi cá nhân anh hùng hào kiệt.", "Lịch sử không do ai quyết định, vì nó diễn ra theo quy luật tự nhiên."], ans: 0 },
+            { code: "Chương 3 - Câu 31", chapter: 3, q: "Hình thái ý thức xã hội nào sau đây ra đời từ khi xã hội chưa phân chia giai cấp?", opts: ["Ý thức triết học.", "Ý thức tôn giáo.", "Ý thức chính trị.", "Ý thức pháp quyền."], ans: 1 },
+            { code: "Chương 3 - Câu 32", chapter: 3, q: "Cơ sở hạ tầng là:", opts: ["Toàn bộ đất đai, máy móc, phương tiện để sản xuất của cải vật chất trong xã hội.", "Toàn bộ những quan hệ sản xuất hợp thành cơ sở kinh tế của một xã hội nhất định.", "Toàn bộ sinh hoạt vật chất và điều kiện sinh hoạt vật chất của một xã hội.", "Toàn bộ cơ cấu công - nông nghiệp của một nền kinh tế, xã hội nhất định."], ans: 1 },
+            { code: "Chương 3 - Câu 33", chapter: 3, q: "Các yếu tố cơ bản cấu thành tồn tại xã hội bao gồm:", opts: ["Phương thức sản xuất và điều kiện tự nhiên - hoàn cảnh địa lý.", "Phương thức sản xuất, điều kiện tự nhiên - hoàn cảnh địa lý và dân cư.", "Phương thức sản xuất, xã hội và dân cư.", "Điều kiện tự nhiên - hoàn cảnh địa lý và dân cư."], ans: 1 },
+            { code: "Chương 3 - Câu 34", chapter: 3, q: "Điền thêm từ để hoàn thiện nhận định sau đây và xác định đó là nhận định của ai: “Điểm khác biệt căn bản giữa xã hội loài người với xã hội loài vật là ở chỗ: loài vật may mắn lắm chỉ hái lượm trong khi con người lại……..”", opts: ["Biết sáng tạo/Ph. Ăngghen.", "Sản xuất/Ph. Ăngghen.", "Tiến hành lao động/ C. Mác.", "Tư duy/ V.I. Lênin."], ans: 1 },
+            { code: "Chương 3 - Câu 35", chapter: 3, q: "Yếu tố nào sau đây không thuộc cơ sở hạ tầng ở Việt Nam hiện nay?", opts: ["Chủ nghĩa Mác – Lênin và tư tưởng Hồ Chí Minh.", "Kinh tế tư nhân.", "Kinh tế nhà nước.", "Kinh tế tập thể."], ans: 0 },
+            { code: "Chương 3 - Câu 36", chapter: 3, q: "Theo quan điểm của triết học Mác - Lênin, trong xã hội có giai cấp đối kháng, giai cấp nào sẽ là giai cấp thống trị?", opts: ["Giai cấp đông đảo nhất trong xã hội.", "Giai cấp đóng vai trò là lực lượng sản xuất chủ yếu của xã hội.", "Giai cấp nắm quyền sở hữu tư liệu sản xuất chủ yếu của xã hội.", "Tầng lớp có trình độ hiểu biết về khoa học cao nhất trong xã hội."], ans: 2 },
+            { code: "Chương 3 - Câu 37", chapter: 3, q: "Yếu tố nào sau đây được coi là yếu tố động nhất (thay đổi nhanh nhất) của lực lượng sản xuất?", opts: ["Công cụ lao động.", "Đối tượng lao động.", "Người lao động.", "Các tư liệu lao động khác."], ans: 0 },
+            { code: "Chương 3 - Câu 38", chapter: 3, q: "Cấu trúc của hình thái kinh tế - xã hội bao gồm những yếu tố cơ bản nào?", opts: ["Quan hệ sản xuất, cơ sở hạ tầng, kiến trúc thượng tầng.", "Cơ sở hạ tầng, kiến trúc thượng tầng, nhà nước.", "Lực lượng sản xuất, quan hệ sản xuất, kiến trúc thượng tầng.", "Lực lượng sản xuất, quan hệ sản xuất, ý thức xã hội."], ans: 2 },
+            { code: "Chương 3 - Câu 39", chapter: 3, q: "Điền từ còn thiếu vào chỗ trống trong câu sau: “Trong một (……) thì (……) là yếu tố thường xuyên biến đổi, còn ( ……) là yếu tố tương đối ổn định”.", opts: ["Quan hệ sản xuất/quan hệ phân phối/ quan hệ sở hữu.", "Lực lượng sản xuất/ người lao động/ tư liệu sản xuất.", "Phương thức sản xuất/ lực lượng sản xuất/quan hệ sản xuất.", "Phương thức sản xuất/ quan hệ sản xuất/tư liệu sản xuất."], ans: 2 },
+            { code: "Chương 3 - Câu 40", chapter: 3, q: "Trong các định nghĩa sau đây, định nghĩa nào là của triết học Mác - Lênin về con người?", opts: ["Con người là động vật biết tư duy.", "Con người là động vật kinh tế.", "Con người là thực thể tự nhiên.", "Con người là thực thể sinh học - xã hội."], ans: 3 },
+            { code: "Chương 3 - Câu 41", chapter: 3, q: "Xã hội có các loại hình sản xuất cơ bản là:", opts: ["Sản xuất ra văn hóa, con người và đời sống tinh thần.", "Sản xuất ra của cải vật chất, đời sống tinh thần và nghệ thuật.", "Sản xuất vật chất, sản xuất tinh thần, sản xuất ra bản thân con người.", "Sản xuất vật chất, sản xuất tinh thần, sản xuất văn hóa."], ans: 2 },
+            { code: "Chương 3 - Câu 42", chapter: 3, q: "Cơ sở làm phát sinh những quan hệ xã hội như chính trị, đạo đức, pháp luật là:", opts: ["Những quan hệ sản xuất vật chất của xã hội.", "Trình độ nhận thức của con người ngày càng cao.", "Quan hệ giữa con người với con người ngày càng phức tạp.", "Ý muốn của giai cấp thống trị."], ans: 0 },
+            { code: "Chương 3 - Câu 43", chapter: 3, q: "Lựa chọn phương án đúng về tính độc lập tương đối của ý thức xã hội:", opts: ["Ý thức xã hội luôn lạc hậu hơn so với tồn tại xã hội.", "Tồn tại xã hội thay đổi nhưng có một số bộ phận của ý thức xã hội chưa thay đổi ngay cùng với tồn tại xã hội.", "Các hình thái ý thức xã hội trong sự phát triển không thể tác động qua lại lẫn nhau.", "Trong xã hội có giai cấp, tính kế thừa của ý thức xã hội không gắn liền với tính giai cấp của nó."], ans: 1 },
+            { code: "Chương 3 - Câu 44", chapter: 3, q: "Đặc điểm bao trùm thời kỳ quá độ lên chủ nghĩa xã hội ở Việt Nam là:", opts: ["Lực lượng sản xuất lạc hậu.", "Quan hệ sản xuất lạc hậu.", "Năng suất lao động thấp.", "Từ một nền sản xuất nhỏ bỏ qua chế độ tư bản chủ nghĩa."], ans: 3 },
+            { code: "Chương 3 - Câu 45", chapter: 3, q: "Cơ sở hạ tầng của Việt Nam trong thời kỳ quá độ đi lên chủ nghĩa xã hội được xác định là:", opts: ["Hệ thống điện - đường - trường - trạm hiện đại, rộng khắp cả nước.", "Nền kinh tế thị trường hiện đại.", "Nền kinh tế thị trường theo định hướng xã hội chủ nghĩa.", "Nền sản xuất được công nghiệp hóa, hiện đại hóa ở trình độ tiên tiến."], ans: 2 },
+            { code: "Chương 3 - Câu 46", chapter: 3, q: "Theo quan điểm của chủ nghĩa duy vật lịch sử:", opts: ["Ý thức xã hội quyết định tồn tại xã hội.", "Ý thức xã hội thường vượt trước tồn tại xã hội.", "Ý thức xã hội có tính kế thừa.", "Ý thức xã hội luôn lạc hậu hơn tồn tại xã hội."], ans: 2 },
+            { code: "Chương 3 - Câu 47", chapter: 3, q: "Kết cấu của một hình thái kinh tế - xã hội bao gồm những yếu tố cơ bản sau:", opts: ["Lực lượng sản xuất, quan hệ sản xuất, tồn tại xã hội, ý thức xã hội, kiến trúc thượng tầng, cơ sở hạ tầng.", "Lực lượng sản xuất, cơ sở hạ tầng, tồn tại xã hội.", "Lực lượng sản xuất, ý thức xã hội, kiến trúc thượng tầng.", "Lực lượng sản xuất, quan hệ sản xuất và kiến trúc thượng tầng."], ans: 3 },
+            { code: "Chương 3 - Câu 48", chapter: 3, q: "Quan niệm “Bản chất con người không phải là một cái trừu tượng của cá nhân riêng biệt. Trong tính hiện thực của nó, bản chất con người là tổng hòa những quan hệ xã hội” là của ai và trong tác phẩm nào?", opts: ["C. Mác/Hệ tư tưởng Đức.", "Ph. Ăngghen/ Biện chứng của tự nhiên.", "C. Mác/Bản thảo kinh tế - triết học.", "C. Mác/Luận cương về Feuerbach."], ans: 3 },
+            { code: "Chương 3 - Câu 49", chapter: 3, q: "Khi tồn tại xã hội thay đổi thì:", opts: ["Ý thức tôn giáo sẽ không thay đổi.", "Ý thức triết học sẽ thay đổi triệt để.", "Ý thức xã hội sớm hay muộn cũng sẽ có những thay đổi nhất định.", "Ý thức xã hội sẽ thay đổi một cách hệ thống và đồng bộ."], ans: 2 }
+        ];
+
+        const CHAPTER_LABELS = {
+            1: "Chương 1: Khái luận về triết học",
+            2: "Chương 2: Chủ nghĩa duy vật biện chứng",
+            3: "Chương 3: Chủ nghĩa duy vật lịch sử"
+        };
+
+        const LETTERS = ["A", "B", "C", "D"];
+        const BEST_SCORE_KEY = "triet_mac_lenin_best_score";
+
+        // ============================================================
+        // TRẠNG THÁI ỨNG DỤNG
+        // ============================================================
+        let appState = {
+            view: "home",
+            scope: "all",
+            mode: "practice",
+            questions: [],
+            currentIdx: 0,
+            answers: {},
+            revealed: {},
+            flagged: {},
+            timeLimitSec: 0,
+            elapsedSec: 0,
+            timerId: null
+        };
+
+        // ============================================================
+        // KHỞI TẠO & ĐIỀU HƯỚNG MÀN HÌNH
+        // ============================================================
+        function initApp() {
+            loadBestScore();
+            updateCountDropdown();
+            bindKeyboard();
+        }
+
+        function showView(viewName) {
+            appState.view = viewName;
+            document.getElementById("view-home").classList.add("hidden");
+            document.getElementById("view-quiz").classList.add("hidden");
+            document.getElementById("view-result").classList.add("hidden");
+            document.getElementById("view-bank").classList.add("hidden");
+
+            document.getElementById("view-" + viewName).classList.remove("hidden");
+
+            document.getElementById("tab-home").classList.toggle("active", viewName !== "bank");
+            document.getElementById("tab-bank").classList.toggle("active", viewName === "bank");
+            window.scrollTo(0, 0);
+        }
+
+        function loadBestScore() {
+            try {
+                const best = localStorage.getItem(BEST_SCORE_KEY);
+                if (best) {
+                    document.getElementById("best-score-display").textContent = best + "đ";
+                }
+            } catch (e) {}
+        }
+
+        function saveBestScore(scoreNum) {
+            try {
+                const prev = parseFloat(localStorage.getItem(BEST_SCORE_KEY) || "0");
+                if (scoreNum > prev) {
+                    localStorage.setItem(BEST_SCORE_KEY, scoreNum.toFixed(1));
+                    loadBestScore();
+                }
+            } catch (e) {}
+        }
+
+        // ============================================================
+        // THIẾT LẬP CẤU HÌNH Ở TRANG CHỦ
+        // ============================================================
+        function selectScope(scopeVal) {
+            appState.scope = scopeVal;
+            document.querySelectorAll("#scope-cards .choice-card").forEach(el => {
+                el.classList.toggle("selected", el.getAttribute("data-scope") === scopeVal);
+            });
+            updateCountDropdown();
+        }
+
+        function selectMode(modeVal) {
+            appState.mode = modeVal;
+            document.querySelectorAll("#mode-cards .choice-card").forEach(el => {
+                el.classList.toggle("selected", el.getAttribute("data-mode") === modeVal);
+            });
+            const timeSel = document.getElementById("cfg-time");
+            if (modeVal === "exam" && timeSel.value === "0") {
+                timeSel.value = "45";
+            } else if (modeVal === "practice") {
+                timeSel.value = "0";
+            }
+        }
+
+        function updateCountDropdown() {
+            const total = appState.scope === "all"
+                ? QUESTIONS_DB.length
+                : QUESTIONS_DB.filter(q => q.chapter === Number(appState.scope)).length;
+
+            const sel = document.getElementById("cfg-count");
+            let optsHtml = `<option value="all">Tất cả câu hỏi trong phạm vi (${total} câu)</option>`;
+            [10, 20, 30, 40, 50].forEach(n => {
+                if (n < total) {
+                    optsHtml += `<option value="${n}">${n} câu ngẫu nhiên</option>`;
+                }
+            });
+            sel.innerHTML = optsHtml;
+        }
+
+        function shuffleList(arr) {
+            const copy = arr.slice();
+            for (let i = copy.length - 1; i > 0; i--) {
+                const j = Math.floor(Math.random() * (i + 1));
+                const tmp = copy[i];
+                copy[i] = copy[j];
+                copy[j] = tmp;
+            }
+            return copy;
+        }
+
+        // ============================================================
+        // BẮT ĐẦU BÀI LÀM
+        // ============================================================
+        function startQuiz(customPool) {
+            const countVal = document.getElementById("cfg-count").value;
+            const timeMinutes = Number(document.getElementById("cfg-time").value);
+            const shuffleQ = document.getElementById("cfg-shuffle-q").checked;
+            const shuffleA = document.getElementById("cfg-shuffle-a").checked;
+
+            let pool = [];
+            if (customPool && customPool.length > 0) {
+                pool = customPool;
+            } else {
+                pool = appState.scope === "all"
+                    ? QUESTIONS_DB.slice()
+                    : QUESTIONS_DB.filter(item => item.chapter === Number(appState.scope));
+
+                if (shuffleQ || countVal !== "all") {
+                    pool = shuffleList(pool);
+                }
+                if (countVal !== "all") {
+                    pool = pool.slice(0, Number(countVal));
+                }
+            }
+
+            const prepared = pool.map(item => {
+                let paired = item.opts.map((text, idx) => ({
+                    text: text,
+                    isRight: idx === item.ans
+                }));
+                if (shuffleA && !customPool) {
+                    paired = shuffleList(paired);
+                }
+                return {
+                    code: item.code,
+                    chapter: item.chapter,
+                    q: item.q,
+                    opts: paired.map(p => p.text),
+                    ans: paired.findIndex(p => p.isRight)
+                };
+            });
+
+            stopClock();
+            appState.questions = prepared;
+            appState.currentIdx = 0;
+            appState.answers = {};
+            appState.revealed = {};
+            appState.flagged = {};
+            appState.timeLimitSec = timeMinutes * 60;
+            appState.elapsedSec = 0;
+
+            setupQuizHeader();
+            renderQuestionCard();
+            renderPalette();
+            updateLiveStats();
+            showView("quiz");
+            startClock();
+        }
+
+        function startClock() {
+            stopClock();
+            renderClockText();
+            appState.timerId = setInterval(() => {
+                appState.elapsedSec++;
+                renderClockText();
+                if (appState.timeLimitSec > 0 && appState.elapsedSec >= appState.timeLimitSec) {
+                    stopClock();
+                    showModal("Hết thời gian!", "Thời gian làm bài thi thử đã hết. Hệ thống sẽ chấm điểm ngay bây giờ.", false, () => finishQuiz());
+                }
+            }, 1000);
+        }
+
+        function stopClock() {
+            if (appState.timerId) {
+                clearInterval(appState.timerId);
+                appState.timerId = null;
+            }
+        }
+
+        function formatTime(sec) {
+            const m = Math.floor(sec / 60);
+            const s = sec % 60;
+            return String(m).padStart(2, "0") + ":" + String(s).padStart(2, "0");
+        }
+
+        function renderClockText() {
+            const el = document.getElementById("qz-timer");
+            if (appState.timeLimitSec > 0) {
+                const left = Math.max(0, appState.timeLimitSec - appState.elapsedSec);
+                el.textContent = "⏱ " + formatTime(left);
+                el.classList.toggle("urgent", left <= 60);
+            } else {
+                el.textContent = "⏱ " + formatTime(appState.elapsedSec);
+                el.classList.remove("urgent");
+            }
+        }
+
+        // ============================================================
+        // HIỂN THỊ CÂU HỎI & XỬ LÝ TƯƠNG TÁC
+        // ============================================================
+        function setupQuizHeader() {
+            const isPrac = appState.mode === "practice";
+            document.getElementById("qz-mode-label").textContent = isPrac ? "Chế độ Ôn luyện" : "Chế độ Thi thử";
+            document.getElementById("qz-scope-label").textContent = appState.scope === "all"
+                ? "Tất cả 3 chương"
+                : CHAPTER_LABELS[appState.scope];
+
+            document.getElementById("qz-ok-box").style.display = isPrac ? "inline-block" : "none";
+            document.getElementById("qz-err-box").style.display = isPrac ? "inline-block" : "none";
+            document.getElementById("qz-total-count").textContent = appState.questions.length;
+            document.getElementById("pal-total-lbl").textContent = appState.questions.length + " câu";
+        }
+
+        function renderQuestionCard() {
+            const idx = appState.currentIdx;
+            const item = appState.questions[idx];
+            const isPrac = appState.mode === "practice";
+            const chosen = appState.answers[idx];
+            const isShowAns = Boolean(appState.revealed[idx]) || (isPrac && chosen !== undefined);
+
+            document.getElementById("qz-num-badge").textContent = `Câu ${idx + 1} / ${appState.questions.length}`;
+            document.getElementById("qz-chap-badge").textContent = CHAPTER_LABELS[item.chapter];
+            document.getElementById("qz-orig-id").textContent = item.code;
+            document.getElementById("qz-question-text").textContent = item.q;
+
+            const flagBtn = document.getElementById("qz-flag-btn");
+            flagBtn.classList.toggle("flagged", Boolean(appState.flagged[idx]));
+            flagBtn.textContent = appState.flagged[idx] ? "🚩 Đã đánh dấu" : "🚩 Đánh dấu";
+
+            const optsBox = document.getElementById("qz-options");
+            optsBox.innerHTML = "";
+
+            item.opts.forEach((optText, oIdx) => {
+                const btn = document.createElement("button");
+                btn.type = "button";
+                btn.className = "option-btn";
+
+                const isSelected = chosen === oIdx;
+                const isCorrect = item.ans === oIdx;
+
+                if (isShowAns) {
+                    btn.classList.add("locked");
+                    if (isCorrect) {
+                        btn.classList.add("correct");
+                    } else if (isSelected && !isCorrect) {
+                        btn.classList.add("wrong");
+                    } else {
+                        btn.classList.add("dimmed");
+                    }
+                } else if (isSelected) {
+                    btn.classList.add("selected");
+                }
+
+                btn.onclick = () => chooseOption(oIdx);
+                btn.innerHTML = `
+                    <span class="opt-letter">${LETTERS[oIdx]}</span>
+                    <span style="flex:1; padding-top:2px;">${optText}</span>
+                `;
+                optsBox.appendChild(btn);
+            });
+
+            // Feedback banner
+            const fb = document.getElementById("qz-feedback");
+            if (isShowAns) {
+                fb.classList.remove("hidden", "ok", "err", "info");
+                const rightChar = LETTERS[item.ans];
+                const rightText = item.opts[item.ans];
+
+                if (chosen === undefined) {
+                    fb.classList.add("info");
+                    fb.innerHTML = `<strong>Đáp án đúng theo tài liệu gốc là ${rightChar}:</strong> ${rightText}`;
+                } else if (chosen === item.ans) {
+                    fb.classList.add("ok");
+                    fb.innerHTML = `<strong>✓ Chính xác!</strong> Bạn đã chọn đúng phương án <strong>${rightChar}</strong>.`;
+                } else {
+                    fb.classList.add("err");
+                    fb.innerHTML = `<strong>✕ Chưa đúng!</strong> Đáp án được gạch chân trong tài liệu là <strong>${rightChar}</strong>: ${rightText}`;
+                }
+            } else {
+                fb.classList.add("hidden");
+            }
+
+            document.getElementById("btn-prev").disabled = idx === 0;
+            document.getElementById("btn-next").disabled = idx === appState.questions.length - 1;
+        }
+
+        function chooseOption(oIdx) {
+            const idx = appState.currentIdx;
+            const isPrac = appState.mode === "practice";
+
+            if (isPrac && appState.answers[idx] !== undefined) {
+                return; // Khóa sau khi chọn ở chế độ ôn luyện
+            }
+
+            appState.answers[idx] = oIdx;
+            if (isPrac) {
+                appState.revealed[idx] = true;
+            }
+
+            renderQuestionCard();
+            renderPalette();
+            updateLiveStats();
+        }
+
+        function revealAnswerNow() {
+            appState.revealed[appState.currentIdx] = true;
+            renderQuestionCard();
+            renderPalette();
+        }
+
+        function toggleFlag() {
+            const idx = appState.currentIdx;
+            appState.flagged[idx] = !appState.flagged[idx];
+            renderQuestionCard();
+            renderPalette();
+        }
+
+        function jumpTo(idx) {
+            if (idx < 0 || idx >= appState.questions.length) return;
+            appState.currentIdx = idx;
+            renderQuestionCard();
+            renderPalette();
+        }
+
+        function goPrev() {
+            if (appState.currentIdx > 0) jumpTo(appState.currentIdx - 1);
+        }
+
+        function goNext() {
+            if (appState.currentIdx < appState.questions.length - 1) jumpTo(appState.currentIdx + 1);
+        }
+
+        function updateLiveStats() {
+            const total = appState.questions.length;
+            const keys = Object.keys(appState.answers);
+            let ok = 0;
+            let err = 0;
+
+            keys.forEach(k => {
+                const i = Number(k);
+                if (appState.answers[i] === appState.questions[i].ans) ok++;
+                else err++;
+            });
+
+            document.getElementById("qz-done-count").textContent = keys.length;
+            document.getElementById("qz-ok-count").textContent = ok;
+            document.getElementById("qz-err-count").textContent = err;
+
+            const pct = total > 0 ? Math.round((keys.length / total) * 100) : 0;
+            document.getElementById("qz-progress-bar").style.width = pct + "%";
+        }
+
+        function renderPalette() {
+            const grid = document.getElementById("qz-palette");
+            const isPrac = appState.mode === "practice";
+            let html = "";
+
+            appState.questions.forEach((item, idx) => {
+                const ans = appState.answers[idx];
+                let cls = "pal-btn";
+                if (idx === appState.currentIdx) cls += " current";
+                if (appState.flagged[idx]) cls += " flagged";
+
+                if (ans !== undefined) {
+                    if (isPrac || appState.revealed[idx]) {
+                        cls += (ans === item.ans) ? " correct" : " wrong";
+                    } else {
+                        cls += " answered";
+                    }
+                }
+
+                html += `<button type="button" class="${cls}" onclick="jumpTo(${idx})">${idx + 1}</button>`;
+            });
+
+            grid.innerHTML = html;
+        }
+
+        // ============================================================
+        // PHÍM TẮT BÀN PHÍM
+        // ============================================================
+        function bindKeyboard() {
+            document.addEventListener("keydown", (e) => {
+                if (appState.view !== "quiz") return;
+                if (!document.getElementById("app-modal").classList.contains("hidden")) return;
+
+                const k = e.key.toUpperCase();
+                if (k === "ARROWLEFT") {
+                    e.preventDefault();
+                    goPrev();
+                } else if (k === "ARROWRIGHT") {
+                    e.preventDefault();
+                    goNext();
+                } else if (k === "A" || k === "1") {
+                    chooseOption(0);
+                } else if (k === "B" || k === "2") {
+                    chooseOption(1);
+                } else if (k === "C" || k === "3") {
+                    chooseOption(2);
+                } else if (k === "D" || k === "4") {
+                    chooseOption(3);
+                }
+            });
+        }
+
+        // ============================================================
+        // NỘP BÀI & CHẤM ĐIỂM
+        // ============================================================
+        function confirmSubmit() {
+            const total = appState.questions.length;
+            const done = Object.keys(appState.answers).length;
+            const left = total - done;
+
+            const msg = left > 0
+                ? `Bạn đã trả lời <strong>${done}/${total}</strong> câu (còn <strong>${left}</strong> câu chưa chọn). Bạn có chắc chắn muốn nộp bài không?`
+                : `Bạn đã hoàn thành tất cả <strong>${total}/${total}</strong> câu hỏi. Nộp bài để xem kết quả ngay?`;
+
+            showModal("Xác nhận nộp bài", msg, true, () => finishQuiz());
+        }
+
+        function finishQuiz() {
+            stopClock();
+            const total = appState.questions.length;
+            let ok = 0;
+            let err = 0;
+            let skip = 0;
+
+            appState.questions.forEach((item, idx) => {
+                const ans = appState.answers[idx];
+                if (ans === undefined) skip++;
+                else if (ans === item.ans) ok++;
+                else err++;
+            });
+
+            const score10 = total > 0 ? (ok / total) * 10 : 0;
+            saveBestScore(score10);
+
+            document.getElementById("res-score").textContent = score10.toFixed(2);
+            document.getElementById("res-ok").textContent = ok;
+            document.getElementById("res-tot").textContent = total;
+            document.getElementById("res-meta").textContent =
+                `${appState.mode === "practice" ? "Chế độ Ôn luyện" : "Chế độ Thi thử"} • Thời gian làm bài: ${formatTime(appState.elapsedSec)}`;
+
+            document.getElementById("res-box-ok").textContent = ok;
+            document.getElementById("res-box-err").textContent = err;
+            document.getElementById("res-box-skip").textContent = skip;
+
+            const wrongOrSkip = err + skip;
+            const retryBtn = document.getElementById("btn-retry-wrong");
+            document.getElementById("res-wrong-btn-cnt").textContent = wrongOrSkip;
+            retryBtn.classList.toggle("hidden", wrongOrSkip === 0);
+
+            renderReviewList("all");
+            showView("result");
+        }
+
+        function renderReviewList(filter) {
+            document.getElementById("flt-all").className = filter === "all" ? "btn btn-primary" : "btn btn-secondary";
+            document.getElementById("flt-wrong").className = filter === "wrong" ? "btn btn-primary" : "btn btn-secondary";
+            document.getElementById("flt-correct").className = filter === "correct" ? "btn btn-primary" : "btn btn-secondary";
+
+            const container = document.getElementById("res-review-list");
+            let html = "";
+            let count = 0;
+
+            appState.questions.forEach((item, idx) => {
+                const ans = appState.answers[idx];
+                const isOk = ans !== undefined && ans === item.ans;
+
+                if (filter === "wrong" && isOk) return;
+                if (filter === "correct" && !isOk) return;
+
+                count++;
+                const statusBadge = isOk
+                    ? `<span style="background:var(--success-bg); color:var(--success); padding:3px 10px; border-radius:6px; font-size:12px; font-weight:700;">✓ Đúng</span>`
+                    : (ans === undefined
+                        ? `<span style="background:#f1f5f9; color:#475569; padding:3px 10px; border-radius:6px; font-size:12px; font-weight:700;">Chưa làm</span>`
+                        : `<span style="background:var(--danger-bg); color:var(--danger); padding:3px 10px; border-radius:6px; font-size:12px; font-weight:700;">✕ Sai</span>`);
+
+                let optsHtml = "";
+                item.opts.forEach((optText, oIdx) => {
+                    let cls = "review-opt";
+                    let note = "";
+                    if (oIdx === item.ans) {
+                        cls += " is-correct";
+                        note = `<span style="margin-left:auto; font-size:12px; font-weight:700; color:var(--success);">Đáp án đúng</span>`;
+                    } else if (oIdx === ans && ans !== item.ans) {
+                        cls += " is-wrong";
+                        note = `<span style="margin-left:auto; font-size:12px; font-weight:700; color:var(--danger);">Bạn chọn</span>`;
+                    }
+                    optsHtml += `
+                        <div class="${cls}">
+                            <strong>${LETTERS[oIdx]}.</strong>
+                            <span>${optText}</span>
+                            ${note}
+                        </div>
+                    `;
+                });
+
+                html += `
+                    <div class="review-card">
+                        <div style="display:flex; justify-content:space-between; align-items:center; gap:8px; margin-bottom:8px;">
+                            <span style="font-size:13px; font-weight:700; color:var(--primary);">Câu ${idx + 1} (${item.code})</span>
+                            ${statusBadge}
+                        </div>
+                        <div style="font-weight:700; font-size:15px; margin-bottom:8px;">${item.q}</div>
+                        ${optsHtml}
+                    </div>
+                `;
+            });
+
+            if (count === 0) {
+                html = `<div style="text-align:center; padding:32px; color:var(--text-muted);">Không có câu hỏi nào trong mục lọc này.</div>`;
+            }
+
+            container.innerHTML = html;
+        }
+
+        function retryCurrentSet() {
+            const sameList = appState.questions.map(item => ({
+                code: item.code,
+                chapter: item.chapter,
+                q: item.q,
+                opts: item.opts,
+                ans: item.ans
+            }));
+            startQuiz(sameList);
+        }
+
+        function retryWrongOnly() {
+            const wrongPool = [];
+            appState.questions.forEach((item, idx) => {
+                const ans = appState.answers[idx];
+                if (ans === undefined || ans !== item.ans) {
+                    wrongPool.push({
+                        code: item.code,
+                        chapter: item.chapter,
+                        q: item.q,
+                        opts: item.opts,
+                        ans: item.ans
+                    });
+                }
+            });
+            if (wrongPool.length === 0) return;
+            selectMode("practice");
+            startQuiz(wrongPool);
+        }
+
+        // ============================================================
+        // TRA CỨU NGÂN HÀNG 143 CÂU HỎI
+        // ============================================================
+        function openBankView() {
+            stopClock();
+            showView("bank");
+            filterBankList();
+        }
+
+        function filterBankList() {
+            const kw = document.getElementById("bank-search").value.trim().toLowerCase();
+            const chap = document.getElementById("bank-chap-filter").value;
+
+            const filtered = QUESTIONS_DB.filter(item => {
+                if (chap !== "all" && item.chapter !== Number(chap)) return false;
+                if (!kw) return true;
+                const inQ = item.q.toLowerCase().includes(kw) || item.code.toLowerCase().includes(kw);
+                const inOpts = item.opts.some(o => o.toLowerCase().includes(kw));
+                return inQ || inOpts;
+            });
+
+            document.getElementById("bank-count-info").textContent = `Hiển thị ${filtered.length} / ${QUESTIONS_DB.length} câu hỏi`;
+
+            const container = document.getElementById("bank-list-container");
+            if (filtered.length === 0) {
+                container.innerHTML = `<div style="text-align:center; padding:32px; color:var(--text-muted);">Không tìm thấy câu hỏi phù hợp với từ khóa "${kw}".</div>`;
+                return;
+            }
+
+            container.innerHTML = filtered.map(item => {
+                const optsHtml = item.opts.map((optText, oIdx) => {
+                    const isRight = oIdx === item.ans;
+                    return `
+                        <div style="padding: 6px 10px; border-radius: 6px; font-size: 14px; margin-top: 4px; ${isRight ? 'background: var(--success-bg); border: 1px solid var(--success-border);' : ''}">
+                            <span class="${isRight ? 'underline-ans' : ''}">${LETTERS[oIdx].toLowerCase()}. ${optText}</span>
+                        </div>
+                    `;
+                }).join("");
+
+                return `
+                    <div class="review-card" style="padding: 16px;">
+                        <div style="font-size: 12px; font-weight: 700; color: var(--primary); margin-bottom: 4px;">${item.code}</div>
+                        <div style="font-weight: 700; font-size: 15px; margin-bottom: 8px;">${item.q}</div>
+                        ${optsHtml}
+                    </div>
+                `;
+            }).join("");
+        }
+
+        // ============================================================
+        // MODAL & ĐIỀU HƯỚNG VỀ TRANG CHỦ
+        // ============================================================
+        function requestGoHome() {
+            if (appState.view === "quiz") {
+                showModal("Thoát bài làm hiện tại?", "Bạn đang làm bài dở dang. Nếu quay về trang chủ, tiến trình bài này sẽ được đặt lại.", true, () => goHomeDirectly());
+            } else {
+                goHomeDirectly();
+            }
+        }
+
+        function goHomeDirectly() {
+            stopClock();
+            showView("home");
+        }
+
+        function showModal(title, bodyHtml, showCancel, onConfirm) {
+            document.getElementById("modal-title").textContent = title;
+            document.getElementById("modal-body").innerHTML = bodyHtml;
+            const cancelBtn = document.getElementById("modal-cancel");
+            const okBtn = document.getElementById("modal-ok");
+
+            cancelBtn.style.display = showCancel ? "inline-flex" : "none";
+            okBtn.onclick = () => {
+                closeModal();
+                if (onConfirm) onConfirm();
+            };
+            document.getElementById("app-modal").classList.remove("hidden");
+        }
+
+        function closeModal() {
+            document.getElementById("app-modal").classList.add("hidden");
+        }
+
+        // Khởi chạy ngay lập tức khi DOM sẵn sàng
+        if (document.readyState === "loading") {
+            document.addEventListener("DOMContentLoaded", initApp);
+        } else {
+            initApp();
+        }
+    </script>
+<script>if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js');</script>
+</body>
+</html>
